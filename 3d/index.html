@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="fi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Saundimetsä · Käkiaho 3D</title>
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<canvas id="view" aria-label="Käkiaho 3D"></canvas>
+<header>
+ <svg viewBox="0 0 42 42" width="38" height="38" fill="none" aria-hidden="true">
+  <circle cx="21" cy="21" r="20" fill="#c6ef9c"/>
+  <path d="M9 29L15 18H12L18 8L24 18H21L27 29H20V34H16V29Z" fill="#193e36"/>
+  <path d="M24 24V20M28 27V16M32 24V19" stroke="#193e36" stroke-width="2.4" stroke-linecap="round"/>
+ </svg>
+ <div><small>SAUNDIMETSÄ</small><strong>Käkiaho</strong></div>
+</header>
+<section id="panel">
+ <button id="toggle" aria-expanded="false" aria-controls="settings">
+  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#ffd681" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2V4M12 20V22M2 12H4M20 12H22M5 5L6 6M18 18L19 19M5 19L6 18M18 6L19 5"/></svg>
+  <span id="time">15.00</span><span id="fps">– FPS</span>
+  <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 7H6M12 7H21M3 17H12M18 17H21"/><circle cx="9" cy="7" r="3"/><circle cx="15" cy="17" r="3"/></svg>
+ </button>
+ <div id="settings" hidden>
+  <div class="row"><label for="hours" data-en="Time of day">Kellonaika</label><button id="cycle"></button></div>
+  <input id="hours" type="range" min="0" max="23.99" step=".01" value="15">
+  <div class="row"><label for="camera" data-en="Camera">Kamera</label><select id="camera"><option value="iso" data-en="Fixed 2:1">Kiinteä 2:1</option><option value="free" data-en="Free">Vapaa</option></select></div>
+  <div class="row"><label for="quality" data-en="Quality">Laatu</label><select id="quality"><option value="high" data-en="High">Korkea</option><option value="low" data-en="Low">Matala</option></select></div>
+  <div class="row"><label for="place" data-en="Jump to">Siirry</label><select id="place"></select></div>
+  <div class="row"><label for="worldArt" data-en="Scenery">Ympäristö</label><select id="worldArt"><option value="glb" data-en="GLB models">GLB-mallit</option><option value="code" data-en="Procedural">Koodimallit</option></select></div>
+  <div class="row"><label for="avatar" data-en="Player">Hahmo</label><select id="avatar"><option value="code" data-en="Musician">Muusikko</option><option value="character" data-en="GLB test rig">GLB-koehahmo</option></select></div>
+  <button id="openModel" data-en="Preview a local GLB character…">Kokeile omaa GLB-hahmoa…</button>
+  <input id="modelFile" type="file" accept=".glb" hidden>
+  <div id="gear" hidden>
+   <label><input type="checkbox" value="hat_beanie" checked><span data-en="Beanie">Pipo</span></label>
+   <label><input type="checkbox" value="hair_dreads" checked><span data-en="Dreadlocks">Rastat</span></label>
+   <label><input type="checkbox" value="headphones" checked><span data-en="Headphones">Kuulokkeet</span></label>
+   <label><input type="checkbox" value="backpack" checked><span data-en="Backpack">Reppu</span></label>
+  </div>
+  <div id="modelState" role="status"></div>
+  <div class="row"><span data-en="Draw calls">Piirtokutsut</span><output id="calls"></output></div>
+  <div class="row"><span data-en="Triangles">Kolmiot</span><output id="tris"></output></div>
+  <div class="row"><span>X / Z</span><output id="coords"></output></div>
+  <div class="row"><span>Proto 3D</span><a id="lang" href="?lang=en">English</a></div>
+ </div>
+</section>
+<div id="labels"></div>
+<div id="prompt" hidden></div>
+<div id="help">
+ <span><kbd>WASD</kbd> <b data-en="Walk">Liiku</b></span>
+ <span><kbd>⇧</kbd> <b data-en="Run">Juokse</b></span>
+ <span><svg width="15" height="20" viewBox="0 0 16 22" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="1" y="1" width="14" height="20" rx="7"/><path d="M8 5V9"/></svg><b id="mouseHint" data-en="Zoom">Zoomaa</b></span>
+ <span><b data-en="Click to walk">Klikkaa maata kävelläksesi</b></span>
+</div>
+<div id="stick"><i></i></div>
+<div id="touchTip" data-en="Drag to look · Pinch to zoom">Käännä vetämällä · Zoomaa nipistämällä</div>
+<div id="loading" data-en="Loading Käkiaho…">Ladataan Käkiahoa…</div>
+<script type="module" src="./main.js"></script>
+</body></html>

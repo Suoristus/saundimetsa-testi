@@ -1,0 +1,5375 @@
+{
+  "luotu": "2026-12-14",
+  "lahdejuuri": "C:\\Users\\ville\\.gemini\\antigravity\\brain\\6fb2aef4-75af-4d9e-8711-9d93c48b97c7\\scratch",
+  "yhteensa_png": 216,
+  "kansiojakauma": {
+    "oulu_hostinger": 9,
+    "hostinger_uudet": 34,
+    "laajennus_v2": 58,
+    "laajennus_v3": 75,
+    "laajennus_v4": 40
+  },
+  "kaksoiskappaleet": {
+    "identtinen_sisalto_sha256": [],
+    "sama_tiedostonimi": {},
+    "lahisukulaiset_tai_paivitetyt_versiot": [
+      [
+        "laajennus_v4/oulu_mega/oulu_tuiran_biitsi_ranta.png",
+        "laajennus_v4/oulu_mega/oulu_tuiran_biitsi_sauna.png"
+      ],
+      [
+        "laajennus_v4/oulu_mega/oulu_valkoinen_silta_kulma.png",
+        "laajennus_v4/oulu_mega/oulu_valkoinen_silta_suora.png"
+      ],
+      [
+        "laajennus_v4/stadi_paikat/porvoo_punaiset_ranta_aitat.png",
+        "laajennus_v4/stadi_paikat/porvoo_punaiset_ranta_aitat_nb.png"
+      ]
+    ]
+  },
+  "assetit": [
+    {
+      "tiedostonimi": "ainolanpuisto_kasvihuone.png",
+      "suhteellinen_polku": "oulu_hostinger/ainolanpuisto_kasvihuone.png",
+      "koko": {
+        "leveys": 131,
+        "korkeus": 124
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 37.3
+      },
+      "tyyppi": "rakennus",
+      "kayttotarkoitus": "Isometrinen 3/4-rakennus tai tapahtumapaikka",
+      "aiempi_versio_projektissa": [
+        "stadi/ainolanpuisto_kasvihuone.png"
+      ],
+      "pelitila": "pelissa_aiempi_versio_tama_ehdokas",
+      "oven_kynnys_arvio": {
+        "x": 42,
+        "y": 118,
+        "arvio": true
+      },
+      "hahmo_ruutujako": null,
+      "sha256_16": "38eb6f7bd9a00e62",
+      "lahtokansio": "oulu_hostinger"
+    },
+    {
+      "tiedostonimi": "oulu_kirjasto.png",
+      "suhteellinen_polku": "oulu_hostinger/oulu_kirjasto.png",
+      "koko": {
+        "leveys": 156,
+        "korkeus": 152
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 56.2
+      },
+      "tyyppi": "rakennus",
+      "kayttotarkoitus": "Isometrinen 3/4-rakennus tai tapahtumapaikka",
+      "aiempi_versio_projektissa": [
+        "stadi/oulu_kirjasto.png"
+      ],
+      "pelitila": "pelissa_aiempi_versio_tama_ehdokas",
+      "oven_kynnys_arvio": {
+        "x": 70,
+        "y": 125,
+        "arvio": true
+      },
+      "hahmo_ruutujako": null,
+      "sha256_16": "8a8afd21474c8ea4",
+      "lahtokansio": "oulu_hostinger"
+    },
+    {
+      "tiedostonimi": "oulu_makasiini.png",
+      "suhteellinen_polku": "oulu_hostinger/oulu_makasiini.png",
+      "koko": {
+        "leveys": 135,
+        "korkeus": 132
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 56.4
+      },
+      "tyyppi": "rakennus",
+      "kayttotarkoitus": "Isometrinen 3/4-rakennus tai tapahtumapaikka",
+      "aiempi_versio_projektissa": [
+        "stadi/oulu_makasiini.png",
+        "stadi/porvoo_rantamakasiini.png"
+      ],
+      "pelitila": "pelissa_aiempi_versio_tama_ehdokas",
+      "oven_kynnys_arvio": {
+        "x": 38,
+        "y": 112,
+        "arvio": true
+      },
+      "hahmo_ruutujako": null,
+      "sha256_16": "1a70fcb5d268f82b",
+      "lahtokansio": "oulu_hostinger"
+    },
+    {
+      "tiedostonimi": "oulu_rantahotelli.png",
+      "suhteellinen_polku": "oulu_hostinger/oulu_rantahotelli.png",
+      "koko": {
+        "leveys": 225,
+        "korkeus": 214
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 35.3
+      },
+      "tyyppi": "rakennus",
+      "kayttotarkoitus": "Isometrinen 3/4-rakennus tai tapahtumapaikka",
+      "aiempi_versio_projektissa": [
+        "stadi/oulu_rantahotelli.png"
+      ],
+      "pelitila": "pelissa_aiempi_versio_tama_ehdokas",
+      "oven_kynnys_arvio": {
+        "x": 63,
+        "y": 206,
+        "arvio": true
+      },
+      "hahmo_ruutujako": null,
+      "sha256_16": "b4747fda684522a7",
+      "lahtokansio": "oulu_hostinger"
+    },
+    {
+      "tiedostonimi": "oulu_teatteri.png",
+      "suhteellinen_polku": "oulu_hostinger/oulu_teatteri.png",
+      "koko": {
+        "leveys": 187,
+        "korkeus": 177
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 39.8
+      },
+      "tyyppi": "rakennus",
+      "kayttotarkoitus": "Isometrinen 3/4-rakennus tai tapahtumapaikka",
+      "aiempi_versio_projektissa": [
+        "stadi/oulu_teatteri.png"
+      ],
+      "pelitila": "pelissa_aiempi_versio_tama_ehdokas",
+      "oven_kynnys_arvio": {
+        "x": 74,
+        "y": 163,
+        "arvio": true
+      },
+      "hahmo_ruutujako": null,
+      "sha256_16": "4d5c010b2984c981",
+      "lahtokansio": "oulu_hostinger"
+    },
+    {
+      "tiedostonimi": "oulu_toripolliisi.png",
+      "suhteellinen_polku": "oulu_hostinger/oulu_toripolliisi.png",
+      "koko": {
+        "leveys": 61,
+        "korkeus": 62
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 65.4
+      },
+      "tyyppi": "ikoni",
+      "kayttotarkoitus": "UI-, esine-, mainetaso- tai kollektiivi-ikoni (64x64)",
+      "aiempi_versio_projektissa": [
+        "stadi/oulu_toripolliisi.png"
+      ],
+      "pelitila": "pelissa_aiempi_versio_tama_ehdokas",
+      "oven_kynnys_arvio": null,
+      "hahmo_ruutujako": null,
+      "sha256_16": "543025ea4f6286f3",
+      "lahtokansio": "oulu_hostinger"
+    },
+    {
+      "tiedostonimi": "oulu_tuomiokirkko.png",
+      "suhteellinen_polku": "oulu_hostinger/oulu_tuomiokirkko.png",
+      "koko": {
+        "leveys": 229,
+        "korkeus": 233
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 50.8
+      },
+      "tyyppi": "rakennus",
+      "kayttotarkoitus": "Isometrinen 3/4-rakennus tai tapahtumapaikka",
+      "aiempi_versio_projektissa": [
+        "stadi/oulu_tuomiokirkko.png"
+      ],
+      "pelitila": "pelissa_aiempi_versio_tama_ehdokas",
+      "oven_kynnys_arvio": {
+        "x": 75,
+        "y": 228,
+        "arvio": true
+      },
+      "hahmo_ruutujako": null,
+      "sha256_16": "25fb66cc3064feb6",
+      "lahtokansio": "oulu_hostinger"
+    },
+    {
+      "tiedostonimi": "rotuaari_pallo.png",
+      "suhteellinen_polku": "oulu_hostinger/rotuaari_pallo.png",
+      "koko": {
+        "leveys": 68,
+        "korkeus": 68
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 45.2
+      },
+      "tyyppi": "maamerkki_prop",
+      "kayttotarkoitus": "Kaupunki- tai puistomaamerkki / katukaluste",
+      "aiempi_versio_projektissa": [
+        "stadi/rotuaari_pallo.png"
+      ],
+      "pelitila": "pelissa_aiempi_versio_tama_ehdokas",
+      "oven_kynnys_arvio": null,
+      "hahmo_ruutujako": null,
+      "sha256_16": "df1c8c198d6829f5",
+      "lahtokansio": "oulu_hostinger"
+    },
+    {
+      "tiedostonimi": "rotuaari_talo.png",
+      "suhteellinen_polku": "oulu_hostinger/rotuaari_talo.png",
+      "koko": {
+        "leveys": 209,
+        "korkeus": 206
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 25.5
+      },
+      "tyyppi": "rakennus",
+      "kayttotarkoitus": "Isometrinen 3/4-rakennus tai tapahtumapaikka",
+      "aiempi_versio_projektissa": [
+        "stadi/rotuaari_talo.png"
+      ],
+      "pelitila": "pelissa_aiempi_versio_tama_ehdokas",
+      "oven_kynnys_arvio": {
+        "x": 124,
+        "y": 201,
+        "arvio": true
+      },
+      "hahmo_ruutujako": null,
+      "sha256_16": "14eb2bc7ce7aea8b",
+      "lahtokansio": "oulu_hostinger"
+    },
+    {
+      "tiedostonimi": "artistin_matkavarusteet.png",
+      "suhteellinen_polku": "hostinger_uudet/artistin_matkavarusteet.png",
+      "koko": {
+        "leveys": 110,
+        "korkeus": 110
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 34.9
+      },
+      "tyyppi": "ajoneuvo_prop",
+      "kayttotarkoitus": "Kulkuväline / kiertuekalusto",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": null,
+      "hahmo_ruutujako": null,
+      "sha256_16": "8fdce5fa366a367e",
+      "lahtokansio": "hostinger_uudet"
+    },
+    {
+      "tiedostonimi": "astra_artist_backstage.png",
+      "suhteellinen_polku": "hostinger_uudet/astra_artist_backstage.png",
+      "koko": {
+        "leveys": 170,
+        "korkeus": 170
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 38.5
+      },
+      "tyyppi": "rakennus",
+      "kayttotarkoitus": "Isometrinen 3/4-rakennus tai tapahtumapaikka",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": {
+        "x": 82,
+        "y": 160,
+        "arvio": true
+      },
+      "hahmo_ruutujako": null,
+      "sha256_16": "d7ea49be77508518",
+      "lahtokansio": "hostinger_uudet"
+    },
+    {
+      "tiedostonimi": "astra_dj_koppi_lahikuva.png",
+      "suhteellinen_polku": "hostinger_uudet/astra_dj_koppi_lahikuva.png",
+      "koko": {
+        "leveys": 220,
+        "korkeus": 220
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 8.6
+      },
+      "tyyppi": "dj_tausta",
+      "kayttotarkoitus": "DJ-keikkanäkymän tausta / esiintymiskuva",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": null,
+      "hahmo_ruutujako": null,
+      "sha256_16": "e5a8648579ed3b9b",
+      "lahtokansio": "hostinger_uudet"
+    },
+    {
+      "tiedostonimi": "astra_psyke_veistos.png",
+      "suhteellinen_polku": "hostinger_uudet/astra_psyke_veistos.png",
+      "koko": {
+        "leveys": 140,
+        "korkeus": 141
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 36.7
+      },
+      "tyyppi": "maamerkki_prop",
+      "kayttotarkoitus": "Kaupunki- tai puistomaamerkki / katukaluste",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": null,
+      "hahmo_ruutujako": null,
+      "sha256_16": "8b9919d61c0cf591",
+      "lahtokansio": "hostinger_uudet"
+    },
+    {
+      "tiedostonimi": "astra_riippumattoalue.png",
+      "suhteellinen_polku": "hostinger_uudet/astra_riippumattoalue.png",
+      "koko": {
+        "leveys": 170,
+        "korkeus": 170
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 44.1
+      },
+      "tyyppi": "maamerkki_prop",
+      "kayttotarkoitus": "Kaupunki- tai puistomaamerkki / katukaluste",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": null,
+      "hahmo_ruutujako": null,
+      "sha256_16": "ac9683bbca48aed3",
+      "lahtokansio": "hostinger_uudet"
+    },
+    {
+      "tiedostonimi": "astra_uimapaikka_laituri.png",
+      "suhteellinen_polku": "hostinger_uudet/astra_uimapaikka_laituri.png",
+      "koko": {
+        "leveys": 171,
+        "korkeus": 170
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 40.3
+      },
+      "tyyppi": "maamerkki_prop",
+      "kayttotarkoitus": "Kaupunki- tai puistomaamerkki / katukaluste",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": null,
+      "hahmo_ruutujako": null,
+      "sha256_16": "a9bbab279fc3f7ab",
+      "lahtokansio": "hostinger_uudet"
+    },
+    {
+      "tiedostonimi": "astra_uv_kangas_puut.png",
+      "suhteellinen_polku": "hostinger_uudet/astra_uv_kangas_puut.png",
+      "koko": {
+        "leveys": 210,
+        "korkeus": 210
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 57.6
+      },
+      "tyyppi": "maamerkki_prop",
+      "kayttotarkoitus": "Kaupunki- tai puistomaamerkki / katukaluste",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": null,
+      "hahmo_ruutujako": null,
+      "sha256_16": "1ffbe7ea512490cf",
+      "lahtokansio": "hostinger_uudet"
+    },
+    {
+      "tiedostonimi": "astra_valopolku.png",
+      "suhteellinen_polku": "hostinger_uudet/astra_valopolku.png",
+      "koko": {
+        "leveys": 150,
+        "korkeus": 150
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 45.3
+      },
+      "tyyppi": "maamerkki_prop",
+      "kayttotarkoitus": "Kaupunki- tai puistomaamerkki / katukaluste",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": null,
+      "hahmo_ruutujako": null,
+      "sha256_16": "7e0a5fc910e2b54e",
+      "lahtokansio": "hostinger_uudet"
+    },
+    {
+      "tiedostonimi": "bileaukio_taso_1.png",
+      "suhteellinen_polku": "hostinger_uudet/bileaukio_taso_1.png",
+      "koko": {
+        "leveys": 183,
+        "korkeus": 180
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 55.8
+      },
+      "tyyppi": "rakennus",
+      "kayttotarkoitus": "Isometrinen 3/4-rakennus tai tapahtumapaikka",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": {
+        "x": 94,
+        "y": 164,
+        "arvio": true
+      },
+      "hahmo_ruutujako": null,
+      "sha256_16": "4bfb9baea504d4b2",
+      "lahtokansio": "hostinger_uudet"
+    },
+    {
+      "tiedostonimi": "bileaukio_taso_2.png",
+      "suhteellinen_polku": "hostinger_uudet/bileaukio_taso_2.png",
+      "koko": {
+        "leveys": 220,
+        "korkeus": 220
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 24.0
+      },
+      "tyyppi": "rakennus",
+      "kayttotarkoitus": "Isometrinen 3/4-rakennus tai tapahtumapaikka",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": {
+        "x": 112,
+        "y": 214,
+        "arvio": true
+      },
+      "hahmo_ruutujako": null,
+      "sha256_16": "86dca12d23555986",
+      "lahtokansio": "hostinger_uudet"
+    },
+    {
+      "tiedostonimi": "bileaukio_taso_3.png",
+      "suhteellinen_polku": "hostinger_uudet/bileaukio_taso_3.png",
+      "koko": {
+        "leveys": 280,
+        "korkeus": 280
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 36.9
+      },
+      "tyyppi": "rakennus",
+      "kayttotarkoitus": "Isometrinen 3/4-rakennus tai tapahtumapaikka",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": {
+        "x": 104,
+        "y": 255,
+        "arvio": true
+      },
+      "hahmo_ruutujako": null,
+      "sha256_16": "7e500dff56e838f0",
+      "lahtokansio": "hostinger_uudet"
+    },
+    {
+      "tiedostonimi": "kommuuni_kattoterassi.png",
+      "suhteellinen_polku": "hostinger_uudet/kommuuni_kattoterassi.png",
+      "koko": {
+        "leveys": 180,
+        "korkeus": 180
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 41.6
+      },
+      "tyyppi": "sisatila",
+      "kayttotarkoitus": "Sisätilanäkymä / huonekuva",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": null,
+      "hahmo_ruutujako": null,
+      "sha256_16": "743ba3a68057b3f0",
+      "lahtokansio": "hostinger_uudet"
+    },
+    {
+      "tiedostonimi": "kommuuni_keittio.png",
+      "suhteellinen_polku": "hostinger_uudet/kommuuni_keittio.png",
+      "koko": {
+        "leveys": 154,
+        "korkeus": 150
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 34.6
+      },
+      "tyyppi": "sisatila",
+      "kayttotarkoitus": "Sisätilanäkymä / huonekuva",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": null,
+      "hahmo_ruutujako": null,
+      "sha256_16": "7ca84a747221cfd8",
+      "lahtokansio": "hostinger_uudet"
+    },
+    {
+      "tiedostonimi": "kommuuni_kellaristudio.png",
+      "suhteellinen_polku": "hostinger_uudet/kommuuni_kellaristudio.png",
+      "koko": {
+        "leveys": 160,
+        "korkeus": 160
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 28.2
+      },
+      "tyyppi": "sisatila",
+      "kayttotarkoitus": "Sisätilanäkymä / huonekuva",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": null,
+      "hahmo_ruutujako": null,
+      "sha256_16": "59061523d015a85c",
+      "lahtokansio": "hostinger_uudet"
+    },
+    {
+      "tiedostonimi": "kommuuni_olohuone_levyhylly.png",
+      "suhteellinen_polku": "hostinger_uudet/kommuuni_olohuone_levyhylly.png",
+      "koko": {
+        "leveys": 150,
+        "korkeus": 150
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 32.8
+      },
+      "tyyppi": "sisatila",
+      "kayttotarkoitus": "Sisätilanäkymä / huonekuva",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": null,
+      "hahmo_ruutujako": null,
+      "sha256_16": "6a09478c6799dfbd",
+      "lahtokansio": "hostinger_uudet"
+    },
+    {
+      "tiedostonimi": "kommuuni_parveke.png",
+      "suhteellinen_polku": "hostinger_uudet/kommuuni_parveke.png",
+      "koko": {
+        "leveys": 140,
+        "korkeus": 140
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 30.6
+      },
+      "tyyppi": "sisatila",
+      "kayttotarkoitus": "Sisätilanäkymä / huonekuva",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": null,
+      "hahmo_ruutujako": null,
+      "sha256_16": "ef12748f5d417735",
+      "lahtokansio": "hostinger_uudet"
+    },
+    {
+      "tiedostonimi": "kommuuni_pelaajan_huone.png",
+      "suhteellinen_polku": "hostinger_uudet/kommuuni_pelaajan_huone.png",
+      "koko": {
+        "leveys": 153,
+        "korkeus": 150
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 34.8
+      },
+      "tyyppi": "sisatila",
+      "kayttotarkoitus": "Sisätilanäkymä / huonekuva",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": null,
+      "hahmo_ruutujako": null,
+      "sha256_16": "7b707315fa524e6f",
+      "lahtokansio": "hostinger_uudet"
+    },
+    {
+      "tiedostonimi": "kommuuni_pohja.png",
+      "suhteellinen_polku": "hostinger_uudet/kommuuni_pohja.png",
+      "koko": {
+        "leveys": 280,
+        "korkeus": 280
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 21.0
+      },
+      "tyyppi": "sisatila_pohja",
+      "kayttotarkoitus": "Käveltävä sisätilan pohjakuva",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": null,
+      "hahmo_ruutujako": null,
+      "sha256_16": "ae9078257b122908",
+      "lahtokansio": "hostinger_uudet"
+    },
+    {
+      "tiedostonimi": "kommuuni_sisustus_dekot.png",
+      "suhteellinen_polku": "hostinger_uudet/kommuuni_sisustus_dekot.png",
+      "koko": {
+        "leveys": 140,
+        "korkeus": 140
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 39.3
+      },
+      "tyyppi": "sisustus_kaluste",
+      "kayttotarkoitus": "Irtonaiset sisustus- ja dekoelementit",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": null,
+      "hahmo_ruutujako": null,
+      "sha256_16": "bc19622258f2c91e",
+      "lahtokansio": "hostinger_uudet"
+    },
+    {
+      "tiedostonimi": "koti_studio_taso_1.png",
+      "suhteellinen_polku": "hostinger_uudet/koti_studio_taso_1.png",
+      "koko": {
+        "leveys": 200,
+        "korkeus": 200
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 40.0
+      },
+      "tyyppi": "rakennus",
+      "kayttotarkoitus": "Isometrinen 3/4-rakennus tai tapahtumapaikka",
+      "aiempi_versio_projektissa": [
+        "01_koti_studio.png",
+        "kyla-ehdokkaat/01_koti_studio.png"
+      ],
+      "pelitila": "pelissa_aiempi_versio_tama_ehdokas",
+      "oven_kynnys_arvio": {
+        "x": 96,
+        "y": 173,
+        "arvio": true
+      },
+      "hahmo_ruutujako": null,
+      "sha256_16": "9e3ea6b495ffeef7",
+      "lahtokansio": "hostinger_uudet"
+    },
+    {
+      "tiedostonimi": "koti_studio_taso_2.png",
+      "suhteellinen_polku": "hostinger_uudet/koti_studio_taso_2.png",
+      "koko": {
+        "leveys": 234,
+        "korkeus": 230
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 47.4
+      },
+      "tyyppi": "rakennus",
+      "kayttotarkoitus": "Isometrinen 3/4-rakennus tai tapahtumapaikka",
+      "aiempi_versio_projektissa": [
+        "01_koti_studio.png",
+        "kyla-ehdokkaat/01_koti_studio.png"
+      ],
+      "pelitila": "pelissa_aiempi_versio_tama_ehdokas",
+      "oven_kynnys_arvio": {
+        "x": 69,
+        "y": 212,
+        "arvio": true
+      },
+      "hahmo_ruutujako": null,
+      "sha256_16": "d3144112bd3caf84",
+      "lahtokansio": "hostinger_uudet"
+    },
+    {
+      "tiedostonimi": "koti_studio_taso_3.png",
+      "suhteellinen_polku": "hostinger_uudet/koti_studio_taso_3.png",
+      "koko": {
+        "leveys": 260,
+        "korkeus": 260
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 26.5
+      },
+      "tyyppi": "rakennus",
+      "kayttotarkoitus": "Isometrinen 3/4-rakennus tai tapahtumapaikka",
+      "aiempi_versio_projektissa": [
+        "01_koti_studio.png",
+        "kyla-ehdokkaat/01_koti_studio.png"
+      ],
+      "pelitila": "pelissa_aiempi_versio_tama_ehdokas",
+      "oven_kynnys_arvio": {
+        "x": 100,
+        "y": 251,
+        "arvio": true
+      },
+      "hahmo_ruutujako": null,
+      "sha256_16": "8a00d6648cc40fb0",
+      "lahtokansio": "hostinger_uudet"
+    },
+    {
+      "tiedostonimi": "oma_levyyhtio.png",
+      "suhteellinen_polku": "hostinger_uudet/oma_levyyhtio.png",
+      "koko": {
+        "leveys": 240,
+        "korkeus": 240
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 44.3
+      },
+      "tyyppi": "rakennus",
+      "kayttotarkoitus": "Isometrinen 3/4-rakennus tai tapahtumapaikka",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": {
+        "x": 88,
+        "y": 205,
+        "arvio": true
+      },
+      "hahmo_ruutujako": null,
+      "sha256_16": "0a4cfdfe1f136925",
+      "lahtokansio": "hostinger_uudet"
+    },
+    {
+      "tiedostonimi": "pelaajan_keikkapaku.png",
+      "suhteellinen_polku": "hostinger_uudet/pelaajan_keikkapaku.png",
+      "koko": {
+        "leveys": 130,
+        "korkeus": 130
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 34.0
+      },
+      "tyyppi": "ajoneuvo_prop",
+      "kayttotarkoitus": "Kulkuväline / kiertuekalusto",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": null,
+      "hahmo_ruutujako": null,
+      "sha256_16": "b93ff36474ebe41e",
+      "lahtokansio": "hostinger_uudet"
+    },
+    {
+      "tiedostonimi": "stadi_alikulkutunneli.png",
+      "suhteellinen_polku": "hostinger_uudet/stadi_alikulkutunneli.png",
+      "koko": {
+        "leveys": 166,
+        "korkeus": 160
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 40.0
+      },
+      "tyyppi": "rakennus",
+      "kayttotarkoitus": "Isometrinen 3/4-rakennus tai tapahtumapaikka",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": {
+        "x": 78,
+        "y": 153,
+        "arvio": true
+      },
+      "hahmo_ruutujako": null,
+      "sha256_16": "9f0ebc55ad97f032",
+      "lahtokansio": "hostinger_uudet"
+    },
+    {
+      "tiedostonimi": "stadi_graffitiseina.png",
+      "suhteellinen_polku": "hostinger_uudet/stadi_graffitiseina.png",
+      "koko": {
+        "leveys": 130,
+        "korkeus": 130
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 45.0
+      },
+      "tyyppi": "rakennus",
+      "kayttotarkoitus": "Isometrinen 3/4-rakennus tai tapahtumapaikka",
+      "aiempi_versio_projektissa": [
+        "stadi/astra_graffitiseina.png"
+      ],
+      "pelitila": "pelissa_aiempi_versio_tama_ehdokas",
+      "oven_kynnys_arvio": {
+        "x": 33,
+        "y": 112,
+        "arvio": true
+      },
+      "hahmo_ruutujako": null,
+      "sha256_16": "0a72749f8f177eec",
+      "lahtokansio": "hostinger_uudet"
+    },
+    {
+      "tiedostonimi": "stadi_kattoterassi_1.png",
+      "suhteellinen_polku": "hostinger_uudet/stadi_kattoterassi_1.png",
+      "koko": {
+        "leveys": 172,
+        "korkeus": 170
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 31.3
+      },
+      "tyyppi": "rakennus",
+      "kayttotarkoitus": "Isometrinen 3/4-rakennus tai tapahtumapaikka",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": {
+        "x": 78,
+        "y": 162,
+        "arvio": true
+      },
+      "hahmo_ruutujako": null,
+      "sha256_16": "88805277e45be563",
+      "lahtokansio": "hostinger_uudet"
+    },
+    {
+      "tiedostonimi": "stadi_kattoterassi_2.png",
+      "suhteellinen_polku": "hostinger_uudet/stadi_kattoterassi_2.png",
+      "koko": {
+        "leveys": 170,
+        "korkeus": 170
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 31.3
+      },
+      "tyyppi": "rakennus",
+      "kayttotarkoitus": "Isometrinen 3/4-rakennus tai tapahtumapaikka",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": {
+        "x": 96,
+        "y": 164,
+        "arvio": true
+      },
+      "hahmo_ruutujako": null,
+      "sha256_16": "e58cab1964a9f045",
+      "lahtokansio": "hostinger_uudet"
+    },
+    {
+      "tiedostonimi": "stadi_kaupunkilainen_1.png",
+      "suhteellinen_polku": "hostinger_uudet/stadi_kaupunkilainen_1.png",
+      "koko": {
+        "leveys": 264,
+        "korkeus": 120
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 71.5
+      },
+      "tyyppi": "hahmo_4suunta",
+      "kayttotarkoitus": "4-suuntainen pelihahmo/NPC (etuvasen, etuoikea, takavasen, takaoikea)",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": null,
+      "hahmo_ruutujako": {
+        "ruudut": 4,
+        "ruutukoko": "66x120",
+        "jarjestys": [
+          "etuvasen",
+          "etuoikea",
+          "takavasen",
+          "takaoikea"
+        ],
+        "oletus_jalkapiste": {
+          "x": 33,
+          "y": 110
+        },
+        "mitatut_jalkapisteet": [
+          {
+            "ruutu": 1,
+            "x": 32,
+            "y": 116
+          },
+          {
+            "ruutu": 2,
+            "x": 34,
+            "y": 116
+          },
+          {
+            "ruutu": 3,
+            "x": 32,
+            "y": 114
+          },
+          {
+            "ruutu": 4,
+            "x": 34,
+            "y": 114
+          }
+        ]
+      },
+      "sha256_16": "65a639d81880ab56",
+      "lahtokansio": "hostinger_uudet"
+    },
+    {
+      "tiedostonimi": "stadi_kaupunkilainen_2.png",
+      "suhteellinen_polku": "hostinger_uudet/stadi_kaupunkilainen_2.png",
+      "koko": {
+        "leveys": 264,
+        "korkeus": 120
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 71.8
+      },
+      "tyyppi": "hahmo_4suunta",
+      "kayttotarkoitus": "4-suuntainen pelihahmo/NPC (etuvasen, etuoikea, takavasen, takaoikea)",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": null,
+      "hahmo_ruutujako": {
+        "ruudut": 4,
+        "ruutukoko": "66x120",
+        "jarjestys": [
+          "etuvasen",
+          "etuoikea",
+          "takavasen",
+          "takaoikea"
+        ],
+        "oletus_jalkapiste": {
+          "x": 33,
+          "y": 110
+        },
+        "mitatut_jalkapisteet": [
+          {
+            "ruutu": 1,
+            "x": 32,
+            "y": 116
+          },
+          {
+            "ruutu": 2,
+            "x": 34,
+            "y": 116
+          },
+          {
+            "ruutu": 3,
+            "x": 32,
+            "y": 114
+          },
+          {
+            "ruutu": 4,
+            "x": 34,
+            "y": 114
+          }
+        ]
+      },
+      "sha256_16": "a34107b849e5360e",
+      "lahtokansio": "hostinger_uudet"
+    },
+    {
+      "tiedostonimi": "stadi_kellaribaari.png",
+      "suhteellinen_polku": "hostinger_uudet/stadi_kellaribaari.png",
+      "koko": {
+        "leveys": 189,
+        "korkeus": 190
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 32.6
+      },
+      "tyyppi": "rakennus",
+      "kayttotarkoitus": "Isometrinen 3/4-rakennus tai tapahtumapaikka",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": {
+        "x": 68,
+        "y": 183,
+        "arvio": true
+      },
+      "hahmo_ruutujako": null,
+      "sha256_16": "2d3178357a06f51c",
+      "lahtokansio": "hostinger_uudet"
+    },
+    {
+      "tiedostonimi": "stadi_levykauppa_sisa.png",
+      "suhteellinen_polku": "hostinger_uudet/stadi_levykauppa_sisa.png",
+      "koko": {
+        "leveys": 222,
+        "korkeus": 220
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 44.0
+      },
+      "tyyppi": "sisatila",
+      "kayttotarkoitus": "Sisätilanäkymä / huonekuva",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": null,
+      "hahmo_ruutujako": null,
+      "sha256_16": "8417bea3091f028e",
+      "lahtokansio": "hostinger_uudet"
+    },
+    {
+      "tiedostonimi": "stadi_rautatieasema.png",
+      "suhteellinen_polku": "hostinger_uudet/stadi_rautatieasema.png",
+      "koko": {
+        "leveys": 275,
+        "korkeus": 270
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 47.2
+      },
+      "tyyppi": "rakennus",
+      "kayttotarkoitus": "Isometrinen 3/4-rakennus tai tapahtumapaikka",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": {
+        "x": 151,
+        "y": 263,
+        "arvio": true
+      },
+      "hahmo_ruutujako": null,
+      "sha256_16": "4ce52e5639fe2b28",
+      "lahtokansio": "hostinger_uudet"
+    },
+    {
+      "tiedostonimi": "stadi_underground_klubi_sisa.png",
+      "suhteellinen_polku": "hostinger_uudet/stadi_underground_klubi_sisa.png",
+      "koko": {
+        "leveys": 236,
+        "korkeus": 220
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 43.4
+      },
+      "tyyppi": "sisatila",
+      "kayttotarkoitus": "Sisätilanäkymä / huonekuva",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": null,
+      "hahmo_ruutujako": null,
+      "sha256_16": "fae244ef50e45cc1",
+      "lahtokansio": "hostinger_uudet"
+    },
+    {
+      "tiedostonimi": "dj_bg_beach.png",
+      "suhteellinen_polku": "laajennus_v2/dj_taustat/dj_bg_beach.png",
+      "koko": {
+        "leveys": 220,
+        "korkeus": 220
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 13.9
+      },
+      "tyyppi": "dj_tausta",
+      "kayttotarkoitus": "DJ-keikkanäkymän tausta / esiintymiskuva",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": null,
+      "hahmo_ruutujako": null,
+      "sha256_16": "f6a13628a9951ba4",
+      "lahtokansio": "laajennus_v2"
+    },
+    {
+      "tiedostonimi": "dj_bg_club.png",
+      "suhteellinen_polku": "laajennus_v2/dj_taustat/dj_bg_club.png",
+      "koko": {
+        "leveys": 220,
+        "korkeus": 220
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 20.7
+      },
+      "tyyppi": "dj_tausta",
+      "kayttotarkoitus": "DJ-keikkanäkymän tausta / esiintymiskuva",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": null,
+      "hahmo_ruutujako": null,
+      "sha256_16": "a7b0df5aeff3b59c",
+      "lahtokansio": "laajennus_v2"
+    },
+    {
+      "tiedostonimi": "dj_bg_desert.png",
+      "suhteellinen_polku": "laajennus_v2/dj_taustat/dj_bg_desert.png",
+      "koko": {
+        "leveys": 220,
+        "korkeus": 220
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 19.0
+      },
+      "tyyppi": "dj_tausta",
+      "kayttotarkoitus": "DJ-keikkanäkymän tausta / esiintymiskuva",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": null,
+      "hahmo_ruutujako": null,
+      "sha256_16": "4f730d768b5d5cfe",
+      "lahtokansio": "laajennus_v2"
+    },
+    {
+      "tiedostonimi": "dj_bg_jforest.png",
+      "suhteellinen_polku": "laajennus_v2/dj_taustat/dj_bg_jforest.png",
+      "koko": {
+        "leveys": 220,
+        "korkeus": 220
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 13.4
+      },
+      "tyyppi": "dj_tausta",
+      "kayttotarkoitus": "DJ-keikkanäkymän tausta / esiintymiskuva",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": null,
+      "hahmo_ruutujako": null,
+      "sha256_16": "d7c6e786a45bcfaa",
+      "lahtokansio": "laajennus_v2"
+    },
+    {
+      "tiedostonimi": "dj_bg_livingroom.png",
+      "suhteellinen_polku": "laajennus_v2/dj_taustat/dj_bg_livingroom.png",
+      "koko": {
+        "leveys": 223,
+        "korkeus": 220
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 11.1
+      },
+      "tyyppi": "dj_tausta",
+      "kayttotarkoitus": "DJ-keikkanäkymän tausta / esiintymiskuva",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": null,
+      "hahmo_ruutujako": null,
+      "sha256_16": "02f30888465183d4",
+      "lahtokansio": "laajennus_v2"
+    },
+    {
+      "tiedostonimi": "dj_bg_mountain.png",
+      "suhteellinen_polku": "laajennus_v2/dj_taustat/dj_bg_mountain.png",
+      "koko": {
+        "leveys": 220,
+        "korkeus": 220
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 15.7
+      },
+      "tyyppi": "dj_tausta",
+      "kayttotarkoitus": "DJ-keikkanäkymän tausta / esiintymiskuva",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": null,
+      "hahmo_ruutujako": null,
+      "sha256_16": "9481fc605ebbd3c2",
+      "lahtokansio": "laajennus_v2"
+    },
+    {
+      "tiedostonimi": "item_joro_lahja.png",
+      "suhteellinen_polku": "laajennus_v2/esineet/item_joro_lahja.png",
+      "koko": {
+        "leveys": 64,
+        "korkeus": 64
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 37.3
+      },
+      "tyyppi": "ikoni",
+      "kayttotarkoitus": "UI-, esine-, mainetaso- tai kollektiivi-ikoni (64x64)",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": null,
+      "hahmo_ruutujako": null,
+      "sha256_16": "84d25b2645d51d18",
+      "lahtokansio": "laajennus_v2"
+    },
+    {
+      "tiedostonimi": "item_kala.png",
+      "suhteellinen_polku": "laajennus_v2/esineet/item_kala.png",
+      "koko": {
+        "leveys": 64,
+        "korkeus": 63
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 69.8
+      },
+      "tyyppi": "ikoni",
+      "kayttotarkoitus": "UI-, esine-, mainetaso- tai kollektiivi-ikoni (64x64)",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": null,
+      "hahmo_ruutujako": null,
+      "sha256_16": "ecc4fcd3022a6b73",
+      "lahtokansio": "laajennus_v2"
+    },
+    {
+      "tiedostonimi": "item_kari_pihvi.png",
+      "suhteellinen_polku": "laajennus_v2/esineet/item_kari_pihvi.png",
+      "koko": {
+        "leveys": 64,
+        "korkeus": 63
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 45.8
+      },
+      "tyyppi": "ikoni",
+      "kayttotarkoitus": "UI-, esine-, mainetaso- tai kollektiivi-ikoni (64x64)",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": null,
+      "hahmo_ruutujako": null,
+      "sha256_16": "f6837a21a9718b2f",
+      "lahtokansio": "laajennus_v2"
+    },
+    {
+      "tiedostonimi": "item_kasetti_demo.png",
+      "suhteellinen_polku": "laajennus_v2/esineet/item_kasetti_demo.png",
+      "koko": {
+        "leveys": 64,
+        "korkeus": 64
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 40.0
+      },
+      "tyyppi": "ikoni",
+      "kayttotarkoitus": "UI-, esine-, mainetaso- tai kollektiivi-ikoni (64x64)",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": null,
+      "hahmo_ruutujako": null,
+      "sha256_16": "3b72fa530a7f869f",
+      "lahtokansio": "laajennus_v2"
+    },
+    {
+      "tiedostonimi": "item_kultalevy.png",
+      "suhteellinen_polku": "laajennus_v2/esineet/item_kultalevy.png",
+      "koko": {
+        "leveys": 64,
+        "korkeus": 64
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 34.7
+      },
+      "tyyppi": "ikoni",
+      "kayttotarkoitus": "UI-, esine-, mainetaso- tai kollektiivi-ikoni (64x64)",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": null,
+      "hahmo_ruutujako": null,
+      "sha256_16": "4f5b046ba8b005e8",
+      "lahtokansio": "laajennus_v2"
+    },
+    {
+      "tiedostonimi": "item_lasipiippu.png",
+      "suhteellinen_polku": "laajennus_v2/esineet/item_lasipiippu.png",
+      "koko": {
+        "leveys": 63,
+        "korkeus": 64
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 70.5
+      },
+      "tyyppi": "ikoni",
+      "kayttotarkoitus": "UI-, esine-, mainetaso- tai kollektiivi-ikoni (64x64)",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": null,
+      "hahmo_ruutujako": null,
+      "sha256_16": "a787d1c4a8449638",
+      "lahtokansio": "laajennus_v2"
+    },
+    {
+      "tiedostonimi": "item_lotto_arpa.png",
+      "suhteellinen_polku": "laajennus_v2/esineet/item_lotto_arpa.png",
+      "koko": {
+        "leveys": 64,
+        "korkeus": 64
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 50.7
+      },
+      "tyyppi": "ikoni",
+      "kayttotarkoitus": "UI-, esine-, mainetaso- tai kollektiivi-ikoni (64x64)",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": null,
+      "hahmo_ruutujako": null,
+      "sha256_16": "2f9a9a5dd8efb8b1",
+      "lahtokansio": "laajennus_v2"
+    },
+    {
+      "tiedostonimi": "item_merch_huppari.png",
+      "suhteellinen_polku": "laajennus_v2/esineet/item_merch_huppari.png",
+      "koko": {
+        "leveys": 64,
+        "korkeus": 64
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 41.6
+      },
+      "tyyppi": "ikoni",
+      "kayttotarkoitus": "UI-, esine-, mainetaso- tai kollektiivi-ikoni (64x64)",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": null,
+      "hahmo_ruutujako": null,
+      "sha256_16": "62e973ad4e92f598",
+      "lahtokansio": "laajennus_v2"
+    },
+    {
+      "tiedostonimi": "item_pihka_chillum.png",
+      "suhteellinen_polku": "laajennus_v2/esineet/item_pihka_chillum.png",
+      "koko": {
+        "leveys": 63,
+        "korkeus": 64
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 60.9
+      },
+      "tyyppi": "ikoni",
+      "kayttotarkoitus": "UI-, esine-, mainetaso- tai kollektiivi-ikoni (64x64)",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": null,
+      "hahmo_ruutujako": null,
+      "sha256_16": "5082b946ce05cf42",
+      "lahtokansio": "laajennus_v2"
+    },
+    {
+      "tiedostonimi": "item_saunaolut.png",
+      "suhteellinen_polku": "laajennus_v2/esineet/item_saunaolut.png",
+      "koko": {
+        "leveys": 64,
+        "korkeus": 63
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 48.0
+      },
+      "tyyppi": "ikoni",
+      "kayttotarkoitus": "UI-, esine-, mainetaso- tai kollektiivi-ikoni (64x64)",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": null,
+      "hahmo_ruutujako": null,
+      "sha256_16": "456ba6ea43d7f33e",
+      "lahtokansio": "laajennus_v2"
+    },
+    {
+      "tiedostonimi": "item_vesipullo.png",
+      "suhteellinen_polku": "laajennus_v2/esineet/item_vesipullo.png",
+      "koko": {
+        "leveys": 63,
+        "korkeus": 64
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 67.2
+      },
+      "tyyppi": "ikoni",
+      "kayttotarkoitus": "UI-, esine-, mainetaso- tai kollektiivi-ikoni (64x64)",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": null,
+      "hahmo_ruutujako": null,
+      "sha256_16": "2dfdb628be75f6a4",
+      "lahtokansio": "laajennus_v2"
+    },
+    {
+      "tiedostonimi": "item_vinyyli_lp.png",
+      "suhteellinen_polku": "laajennus_v2/esineet/item_vinyyli_lp.png",
+      "koko": {
+        "leveys": 64,
+        "korkeus": 64
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 44.6
+      },
+      "tyyppi": "ikoni",
+      "kayttotarkoitus": "UI-, esine-, mainetaso- tai kollektiivi-ikoni (64x64)",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": null,
+      "hahmo_ruutujako": null,
+      "sha256_16": "02cbf3a2cdb48f76",
+      "lahtokansio": "laajennus_v2"
+    },
+    {
+      "tiedostonimi": "por_archie_jacobson.png",
+      "suhteellinen_polku": "laajennus_v2/muotokuvat/por_archie_jacobson.png",
+      "koko": {
+        "leveys": 96,
+        "korkeus": 96
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 38.6
+      },
+      "tyyppi": "muotokuva",
+      "kayttotarkoitus": "Dialogimuotokuva (96x96)",
+      "aiempi_versio_projektissa": [
+        "stadi/archie_jacobson.png"
+      ],
+      "pelitila": "pelissa_aiempi_versio_tama_ehdokas",
+      "oven_kynnys_arvio": null,
+      "hahmo_ruutujako": null,
+      "sha256_16": "31bef4aca5ea1c81",
+      "lahtokansio": "laajennus_v2"
+    },
+    {
+      "tiedostonimi": "por_fani_fiia.png",
+      "suhteellinen_polku": "laajennus_v2/muotokuvat/por_fani_fiia.png",
+      "koko": {
+        "leveys": 93,
+        "korkeus": 96
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 32.1
+      },
+      "tyyppi": "muotokuva",
+      "kayttotarkoitus": "Dialogimuotokuva (96x96)",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": null,
+      "hahmo_ruutujako": null,
+      "sha256_16": "d2bdada77e62fb33",
+      "lahtokansio": "laajennus_v2"
+    },
+    {
+      "tiedostonimi": "por_kerjalainen.png",
+      "suhteellinen_polku": "laajennus_v2/muotokuvat/por_kerjalainen.png",
+      "koko": {
+        "leveys": 96,
+        "korkeus": 96
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 34.4
+      },
+      "tyyppi": "muotokuva",
+      "kayttotarkoitus": "Dialogimuotokuva (96x96)",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": null,
+      "hahmo_ruutujako": null,
+      "sha256_16": "238c48206093799e",
+      "lahtokansio": "laajennus_v2"
+    },
+    {
+      "tiedostonimi": "por_klubin_omistaja.png",
+      "suhteellinen_polku": "laajennus_v2/muotokuvat/por_klubin_omistaja.png",
+      "koko": {
+        "leveys": 95,
+        "korkeus": 96
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 45.2
+      },
+      "tyyppi": "muotokuva",
+      "kayttotarkoitus": "Dialogimuotokuva (96x96)",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": null,
+      "hahmo_ruutujako": null,
+      "sha256_16": "8e9f1339ad1a6a1c",
+      "lahtokansio": "laajennus_v2"
+    },
+    {
+      "tiedostonimi": "por_marjaana.png",
+      "suhteellinen_polku": "laajennus_v2/muotokuvat/por_marjaana.png",
+      "koko": {
+        "leveys": 95,
+        "korkeus": 96
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 34.6
+      },
+      "tyyppi": "muotokuva",
+      "kayttotarkoitus": "Dialogimuotokuva (96x96)",
+      "aiempi_versio_projektissa": [
+        "stadi/marjaana.png"
+      ],
+      "pelitila": "pelissa_aiempi_versio_tama_ehdokas",
+      "oven_kynnys_arvio": null,
+      "hahmo_ruutujako": null,
+      "sha256_16": "ceacb7289cdb2945",
+      "lahtokansio": "laajennus_v2"
+    },
+    {
+      "tiedostonimi": "por_marjatta.png",
+      "suhteellinen_polku": "laajennus_v2/muotokuvat/por_marjatta.png",
+      "koko": {
+        "leveys": 93,
+        "korkeus": 96
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 44.8
+      },
+      "tyyppi": "muotokuva",
+      "kayttotarkoitus": "Dialogimuotokuva (96x96)",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": null,
+      "hahmo_ruutujako": null,
+      "sha256_16": "c0832a9802639709",
+      "lahtokansio": "laajennus_v2"
+    },
+    {
+      "tiedostonimi": "por_nimrod.png",
+      "suhteellinen_polku": "laajennus_v2/muotokuvat/por_nimrod.png",
+      "koko": {
+        "leveys": 95,
+        "korkeus": 96
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 43.5
+      },
+      "tyyppi": "muotokuva",
+      "kayttotarkoitus": "Dialogimuotokuva (96x96)",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": null,
+      "hahmo_ruutujako": null,
+      "sha256_16": "f1463e0abfb07238",
+      "lahtokansio": "laajennus_v2"
+    },
+    {
+      "tiedostonimi": "por_pirista_pitaja.png",
+      "suhteellinen_polku": "laajennus_v2/muotokuvat/por_pirista_pitaja.png",
+      "koko": {
+        "leveys": 95,
+        "korkeus": 96
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 33.7
+      },
+      "tyyppi": "muotokuva",
+      "kayttotarkoitus": "Dialogimuotokuva (96x96)",
+      "aiempi_versio_projektissa": [
+        "stadi/pirista_pitaja.png"
+      ],
+      "pelitila": "pelissa_aiempi_versio_tama_ehdokas",
+      "oven_kynnys_arvio": null,
+      "hahmo_ruutujako": null,
+      "sha256_16": "d1edce99bcd7f9f1",
+      "lahtokansio": "laajennus_v2"
+    },
+    {
+      "tiedostonimi": "por_pursunen.png",
+      "suhteellinen_polku": "laajennus_v2/muotokuvat/por_pursunen.png",
+      "koko": {
+        "leveys": 94,
+        "korkeus": 96
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 43.5
+      },
+      "tyyppi": "muotokuva",
+      "kayttotarkoitus": "Dialogimuotokuva (96x96)",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": null,
+      "hahmo_ruutujako": null,
+      "sha256_16": "726f9e7c4f04a250",
+      "lahtokansio": "laajennus_v2"
+    },
+    {
+      "tiedostonimi": "por_retu_pekko.png",
+      "suhteellinen_polku": "laajennus_v2/muotokuvat/por_retu_pekko.png",
+      "koko": {
+        "leveys": 95,
+        "korkeus": 96
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 28.6
+      },
+      "tyyppi": "muotokuva",
+      "kayttotarkoitus": "Dialogimuotokuva (96x96)",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": null,
+      "hahmo_ruutujako": null,
+      "sha256_16": "7308e73071104bbf",
+      "lahtokansio": "laajennus_v2"
+    },
+    {
+      "tiedostonimi": "por_simeoni.png",
+      "suhteellinen_polku": "laajennus_v2/muotokuvat/por_simeoni.png",
+      "koko": {
+        "leveys": 95,
+        "korkeus": 96
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 36.5
+      },
+      "tyyppi": "muotokuva",
+      "kayttotarkoitus": "Dialogimuotokuva (96x96)",
+      "aiempi_versio_projektissa": [
+        "stadi/simeoni.png"
+      ],
+      "pelitila": "pelissa_aiempi_versio_tama_ehdokas",
+      "oven_kynnys_arvio": null,
+      "hahmo_ruutujako": null,
+      "sha256_16": "cafaadb68d35265b",
+      "lahtokansio": "laajennus_v2"
+    },
+    {
+      "tiedostonimi": "por_sirke.png",
+      "suhteellinen_polku": "laajennus_v2/muotokuvat/por_sirke.png",
+      "koko": {
+        "leveys": 95,
+        "korkeus": 96
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 34.8
+      },
+      "tyyppi": "muotokuva",
+      "kayttotarkoitus": "Dialogimuotokuva (96x96)",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": null,
+      "hahmo_ruutujako": null,
+      "sha256_16": "199d6456a7817085",
+      "lahtokansio": "laajennus_v2"
+    },
+    {
+      "tiedostonimi": "por_tino_hartikainen.png",
+      "suhteellinen_polku": "laajennus_v2/muotokuvat/por_tino_hartikainen.png",
+      "koko": {
+        "leveys": 96,
+        "korkeus": 96
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 34.0
+      },
+      "tyyppi": "muotokuva",
+      "kayttotarkoitus": "Dialogimuotokuva (96x96)",
+      "aiempi_versio_projektissa": [
+        "stadi/tino_hartikainen.png"
+      ],
+      "pelitila": "pelissa_aiempi_versio_tama_ehdokas",
+      "oven_kynnys_arvio": null,
+      "hahmo_ruutujako": null,
+      "sha256_16": "30fad75692afa87f",
+      "lahtokansio": "laajennus_v2"
+    },
+    {
+      "tiedostonimi": "por_toimittaja_kaisu.png",
+      "suhteellinen_polku": "laajennus_v2/muotokuvat/por_toimittaja_kaisu.png",
+      "koko": {
+        "leveys": 84,
+        "korkeus": 96
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 36.1
+      },
+      "tyyppi": "muotokuva",
+      "kayttotarkoitus": "Dialogimuotokuva (96x96)",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": null,
+      "hahmo_ruutujako": null,
+      "sha256_16": "0b07f8ad36a002b9",
+      "lahtokansio": "laajennus_v2"
+    },
+    {
+      "tiedostonimi": "sisa_jooga.png",
+      "suhteellinen_polku": "laajennus_v2/sisatilat/sisa_jooga.png",
+      "koko": {
+        "leveys": 229,
+        "korkeus": 220
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 47.4
+      },
+      "tyyppi": "sisatila",
+      "kayttotarkoitus": "Sisätilanäkymä / huonekuva",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": null,
+      "hahmo_ruutujako": null,
+      "sha256_16": "7135f025cffa6363",
+      "lahtokansio": "laajennus_v2"
+    },
+    {
+      "tiedostonimi": "sisa_joro_labra.png",
+      "suhteellinen_polku": "laajennus_v2/sisatilat/sisa_joro_labra.png",
+      "koko": {
+        "leveys": 233,
+        "korkeus": 220
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 33.0
+      },
+      "tyyppi": "sisatila",
+      "kayttotarkoitus": "Sisätilanäkymä / huonekuva",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": null,
+      "hahmo_ruutujako": null,
+      "sha256_16": "aa8d4249840b4b80",
+      "lahtokansio": "laajennus_v2"
+    },
+    {
+      "tiedostonimi": "sisa_kantabaari.png",
+      "suhteellinen_polku": "laajennus_v2/sisatilat/sisa_kantabaari.png",
+      "koko": {
+        "leveys": 234,
+        "korkeus": 230
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 41.9
+      },
+      "tyyppi": "sisatila",
+      "kayttotarkoitus": "Sisätilanäkymä / huonekuva",
+      "aiempi_versio_projektissa": [
+        "05_kantabaari.png",
+        "kyla-ehdokkaat/05_kantabaari.png"
+      ],
+      "pelitila": "pelissa_aiempi_versio_tama_ehdokas",
+      "oven_kynnys_arvio": null,
+      "hahmo_ruutujako": null,
+      "sha256_16": "513f3bf179dbdbeb",
+      "lahtokansio": "laajennus_v2"
+    },
+    {
+      "tiedostonimi": "sisa_kirkko.png",
+      "suhteellinen_polku": "laajennus_v2/sisatilat/sisa_kirkko.png",
+      "koko": {
+        "leveys": 244,
+        "korkeus": 230
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 34.0
+      },
+      "tyyppi": "sisatila",
+      "kayttotarkoitus": "Sisätilanäkymä / huonekuva",
+      "aiempi_versio_projektissa": [
+        "17_kirkko.png",
+        "kyla-04-A/17_kirkko.png",
+        "kyla-04-B/17_kirkko.png",
+        "stadi-ehdokkaat/kallion_kirkko.png",
+        "stadi/kallion_kirkko.png",
+        "stadi/oulu_tuomiokirkko.png"
+      ],
+      "pelitila": "pelissa_aiempi_versio_tama_ehdokas",
+      "oven_kynnys_arvio": null,
+      "hahmo_ruutujako": null,
+      "sha256_16": "6a3b3f3ce8bc17ed",
+      "lahtokansio": "laajennus_v2"
+    },
+    {
+      "tiedostonimi": "sisa_matkatoimisto.png",
+      "suhteellinen_polku": "laajennus_v2/sisatilat/sisa_matkatoimisto.png",
+      "koko": {
+        "leveys": 224,
+        "korkeus": 220
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 40.3
+      },
+      "tyyppi": "sisatila",
+      "kayttotarkoitus": "Sisätilanäkymä / huonekuva",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": null,
+      "hahmo_ruutujako": null,
+      "sha256_16": "ec0174ff0d95491d",
+      "lahtokansio": "laajennus_v2"
+    },
+    {
+      "tiedostonimi": "sisa_mohikaani.png",
+      "suhteellinen_polku": "laajennus_v2/sisatilat/sisa_mohikaani.png",
+      "koko": {
+        "leveys": 220,
+        "korkeus": 220
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 38.1
+      },
+      "tyyppi": "sisatila",
+      "kayttotarkoitus": "Sisätilanäkymä / huonekuva",
+      "aiempi_versio_projektissa": [
+        "25_mullet_mohikaani.png"
+      ],
+      "pelitila": "pelissa_aiempi_versio_tama_ehdokas",
+      "oven_kynnys_arvio": null,
+      "hahmo_ruutujako": null,
+      "sha256_16": "a0cda9417100f19f",
+      "lahtokansio": "laajennus_v2"
+    },
+    {
+      "tiedostonimi": "sisa_otakko_toisen.png",
+      "suhteellinen_polku": "laajennus_v2/sisatilat/sisa_otakko_toisen.png",
+      "koko": {
+        "leveys": 220,
+        "korkeus": 220
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 32.8
+      },
+      "tyyppi": "sisatila",
+      "kayttotarkoitus": "Sisätilanäkymä / huonekuva",
+      "aiempi_versio_projektissa": [
+        "stadi/otakko_toisen.png"
+      ],
+      "pelitila": "pelissa_aiempi_versio_tama_ehdokas",
+      "oven_kynnys_arvio": null,
+      "hahmo_ruutujako": null,
+      "sha256_16": "68ee53fdb3594301",
+      "lahtokansio": "laajennus_v2"
+    },
+    {
+      "tiedostonimi": "sisa_siwa2000.png",
+      "suhteellinen_polku": "laajennus_v2/sisatilat/sisa_siwa2000.png",
+      "koko": {
+        "leveys": 234,
+        "korkeus": 230
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 32.1
+      },
+      "tyyppi": "sisatila",
+      "kayttotarkoitus": "Sisätilanäkymä / huonekuva",
+      "aiempi_versio_projektissa": [
+        "04_siwa2000.png",
+        "kyla-02/04_siwa2000.png",
+        "stadi/karitori_siwa2000.png"
+      ],
+      "pelitila": "pelissa_aiempi_versio_tama_ehdokas",
+      "oven_kynnys_arvio": null,
+      "hahmo_ruutujako": null,
+      "sha256_16": "0cd4dd6657a61866",
+      "lahtokansio": "laajennus_v2"
+    },
+    {
+      "tiedostonimi": "tarina_aavikko_kerjalainen.png",
+      "suhteellinen_polku": "laajennus_v2/tarina_dioramat/tarina_aavikko_kerjalainen.png",
+      "koko": {
+        "leveys": 202,
+        "korkeus": 200
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 52.0
+      },
+      "tyyppi": "tarina_diorama",
+      "kayttotarkoitus": "Tarinakohtauksen kuvitus / matkadiorama",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": null,
+      "hahmo_ruutujako": null,
+      "sha256_16": "ac79b0824b4eca2a",
+      "lahtokansio": "laajennus_v2"
+    },
+    {
+      "tiedostonimi": "tarina_israel_hiekkamyrsky.png",
+      "suhteellinen_polku": "laajennus_v2/tarina_dioramat/tarina_israel_hiekkamyrsky.png",
+      "koko": {
+        "leveys": 214,
+        "korkeus": 210
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 37.8
+      },
+      "tyyppi": "tarina_diorama",
+      "kayttotarkoitus": "Tarinakohtauksen kuvitus / matkadiorama",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": null,
+      "hahmo_ruutujako": null,
+      "sha256_16": "5a9953df9651979c",
+      "lahtokansio": "laajennus_v2"
+    },
+    {
+      "tiedostonimi": "tarina_israel_klubi_yo1.png",
+      "suhteellinen_polku": "laajennus_v2/tarina_dioramat/tarina_israel_klubi_yo1.png",
+      "koko": {
+        "leveys": 224,
+        "korkeus": 220
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 31.3
+      },
+      "tyyppi": "tarina_diorama",
+      "kayttotarkoitus": "Tarinakohtauksen kuvitus / matkadiorama",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": null,
+      "hahmo_ruutujako": null,
+      "sha256_16": "3144f84250afb056",
+      "lahtokansio": "laajennus_v2"
+    },
+    {
+      "tiedostonimi": "tarina_japani_metsapiknik.png",
+      "suhteellinen_polku": "laajennus_v2/tarina_dioramat/tarina_japani_metsapiknik.png",
+      "koko": {
+        "leveys": 200,
+        "korkeus": 200
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 33.2
+      },
+      "tyyppi": "tarina_diorama",
+      "kayttotarkoitus": "Tarinakohtauksen kuvitus / matkadiorama",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": null,
+      "hahmo_ruutujako": null,
+      "sha256_16": "b2f6c6100ead7638",
+      "lahtokansio": "laajennus_v2"
+    },
+    {
+      "tiedostonimi": "tarina_kolme_tuolia.png",
+      "suhteellinen_polku": "laajennus_v2/tarina_dioramat/tarina_kolme_tuolia.png",
+      "koko": {
+        "leveys": 205,
+        "korkeus": 200
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 44.2
+      },
+      "tyyppi": "tarina_diorama",
+      "kayttotarkoitus": "Tarinakohtauksen kuvitus / matkadiorama",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": null,
+      "hahmo_ruutujako": null,
+      "sha256_16": "c4c6bfcfdfd85b0a",
+      "lahtokansio": "laajennus_v2"
+    },
+    {
+      "tiedostonimi": "tarina_lento_kone.png",
+      "suhteellinen_polku": "laajennus_v2/tarina_dioramat/tarina_lento_kone.png",
+      "koko": {
+        "leveys": 161,
+        "korkeus": 160
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 63.1
+      },
+      "tyyppi": "tarina_diorama",
+      "kayttotarkoitus": "Tarinakohtauksen kuvitus / matkadiorama",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": null,
+      "hahmo_ruutujako": null,
+      "sha256_16": "5a009d93f42c4575",
+      "lahtokansio": "laajennus_v2"
+    },
+    {
+      "tiedostonimi": "tarina_olio_ilmestys.png",
+      "suhteellinen_polku": "laajennus_v2/tarina_dioramat/tarina_olio_ilmestys.png",
+      "koko": {
+        "leveys": 198,
+        "korkeus": 200
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 47.8
+      },
+      "tyyppi": "tarina_diorama",
+      "kayttotarkoitus": "Tarinakohtauksen kuvitus / matkadiorama",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": null,
+      "hahmo_ruutujako": null,
+      "sha256_16": "73cb18875569f56d",
+      "lahtokansio": "laajennus_v2"
+    },
+    {
+      "tiedostonimi": "tarina_turkki_maastoauto.png",
+      "suhteellinen_polku": "laajennus_v2/tarina_dioramat/tarina_turkki_maastoauto.png",
+      "koko": {
+        "leveys": 180,
+        "korkeus": 180
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 40.9
+      },
+      "tyyppi": "tarina_diorama",
+      "kayttotarkoitus": "Tarinakohtauksen kuvitus / matkadiorama",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": null,
+      "hahmo_ruutujako": null,
+      "sha256_16": "e575367c487595ff",
+      "lahtokansio": "laajennus_v2"
+    },
+    {
+      "tiedostonimi": "tarina_turkki_shamaani.png",
+      "suhteellinen_polku": "laajennus_v2/tarina_dioramat/tarina_turkki_shamaani.png",
+      "koko": {
+        "leveys": 200,
+        "korkeus": 200
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 35.4
+      },
+      "tyyppi": "tarina_diorama",
+      "kayttotarkoitus": "Tarinakohtauksen kuvitus / matkadiorama",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": null,
+      "hahmo_ruutujako": null,
+      "sha256_16": "07cf4a5ee17c2dbe",
+      "lahtokansio": "laajennus_v2"
+    },
+    {
+      "tiedostonimi": "kausi_avanto_laituri.png",
+      "suhteellinen_polku": "laajennus_v2/vuodenajat/kausi_avanto_laituri.png",
+      "koko": {
+        "leveys": 164,
+        "korkeus": 160
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 54.7
+      },
+      "tyyppi": "kausikohde",
+      "kayttotarkoitus": "Vuodenaika- tai kylätapahtumakohde",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": null,
+      "hahmo_ruutujako": null,
+      "sha256_16": "362b870b95c3bd82",
+      "lahtokansio": "laajennus_v2"
+    },
+    {
+      "tiedostonimi": "kausi_fanipatsas.png",
+      "suhteellinen_polku": "laajennus_v2/vuodenajat/kausi_fanipatsas.png",
+      "koko": {
+        "leveys": 140,
+        "korkeus": 142
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 47.1
+      },
+      "tyyppi": "kausikohde",
+      "kayttotarkoitus": "Vuodenaika- tai kylätapahtumakohde",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": null,
+      "hahmo_ruutujako": null,
+      "sha256_16": "26f06684540bd2ea",
+      "lahtokansio": "laajennus_v2"
+    },
+    {
+      "tiedostonimi": "kausi_joulukuusi.png",
+      "suhteellinen_polku": "laajennus_v2/vuodenajat/kausi_joulukuusi.png",
+      "koko": {
+        "leveys": 150,
+        "korkeus": 152
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 67.6
+      },
+      "tyyppi": "kausikohde",
+      "kayttotarkoitus": "Vuodenaika- tai kylätapahtumakohde",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": null,
+      "hahmo_ruutujako": null,
+      "sha256_16": "5185307b7425fd8a",
+      "lahtokansio": "laajennus_v2"
+    },
+    {
+      "tiedostonimi": "kausi_juhannuskokko.png",
+      "suhteellinen_polku": "laajennus_v2/vuodenajat/kausi_juhannuskokko.png",
+      "koko": {
+        "leveys": 170,
+        "korkeus": 170
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 55.9
+      },
+      "tyyppi": "kausikohde",
+      "kayttotarkoitus": "Vuodenaika- tai kylätapahtumakohde",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": null,
+      "hahmo_ruutujako": null,
+      "sha256_16": "3b618b2e30adda47",
+      "lahtokansio": "laajennus_v2"
+    },
+    {
+      "tiedostonimi": "kausi_korppikivi.png",
+      "suhteellinen_polku": "laajennus_v2/vuodenajat/kausi_korppikivi.png",
+      "koko": {
+        "leveys": 150,
+        "korkeus": 150
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 44.2
+      },
+      "tyyppi": "kausikohde",
+      "kayttotarkoitus": "Vuodenaika- tai kylätapahtumakohde",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": null,
+      "hahmo_ruutujako": null,
+      "sha256_16": "1a53a6e2d688b4fa",
+      "lahtokansio": "laajennus_v2"
+    },
+    {
+      "tiedostonimi": "kausi_laulava_kanto.png",
+      "suhteellinen_polku": "laajennus_v2/vuodenajat/kausi_laulava_kanto.png",
+      "koko": {
+        "leveys": 150,
+        "korkeus": 145
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 50.7
+      },
+      "tyyppi": "kausikohde",
+      "kayttotarkoitus": "Vuodenaika- tai kylätapahtumakohde",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": null,
+      "hahmo_ruutujako": null,
+      "sha256_16": "bc85e4b8b79e6db0",
+      "lahtokansio": "laajennus_v2"
+    },
+    {
+      "tiedostonimi": "kausi_lumiukot.png",
+      "suhteellinen_polku": "laajennus_v2/vuodenajat/kausi_lumiukot.png",
+      "koko": {
+        "leveys": 140,
+        "korkeus": 135
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 38.8
+      },
+      "tyyppi": "kausikohde",
+      "kayttotarkoitus": "Vuodenaika- tai kylätapahtumakohde",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": null,
+      "hahmo_ruutujako": null,
+      "sha256_16": "0a115a08e27e407d",
+      "lahtokansio": "laajennus_v2"
+    },
+    {
+      "tiedostonimi": "kausi_postilaatikko.png",
+      "suhteellinen_polku": "laajennus_v2/vuodenajat/kausi_postilaatikko.png",
+      "koko": {
+        "leveys": 110,
+        "korkeus": 109
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 59.3
+      },
+      "tyyppi": "kausikohde",
+      "kayttotarkoitus": "Vuodenaika- tai kylätapahtumakohde",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": null,
+      "hahmo_ruutujako": null,
+      "sha256_16": "e823928b5ccc670f",
+      "lahtokansio": "laajennus_v2"
+    },
+    {
+      "tiedostonimi": "kausi_sadonkorjuu.png",
+      "suhteellinen_polku": "laajennus_v2/vuodenajat/kausi_sadonkorjuu.png",
+      "koko": {
+        "leveys": 150,
+        "korkeus": 150
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 38.2
+      },
+      "tyyppi": "kausikohde",
+      "kayttotarkoitus": "Vuodenaika- tai kylätapahtumakohde",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": null,
+      "hahmo_ruutujako": null,
+      "sha256_16": "ffa241afb94c834f",
+      "lahtokansio": "laajennus_v2"
+    },
+    {
+      "tiedostonimi": "kiertue_bussi.png",
+      "suhteellinen_polku": "laajennus_v3/kiertueet/kiertue_bussi.png",
+      "koko": {
+        "leveys": 181,
+        "korkeus": 180
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 48.5
+      },
+      "tyyppi": "ajoneuvo_prop",
+      "kayttotarkoitus": "Kulkuväline / kiertuekalusto",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": null,
+      "hahmo_ruutujako": null,
+      "sha256_16": "7d238e3368f5cd30",
+      "lahtokansio": "laajennus_v3"
+    },
+    {
+      "tiedostonimi": "kiertue_eurooppa_kellari.png",
+      "suhteellinen_polku": "laajennus_v3/kiertueet/kiertue_eurooppa_kellari.png",
+      "koko": {
+        "leveys": 220,
+        "korkeus": 220
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 38.5
+      },
+      "tyyppi": "rakennus",
+      "kayttotarkoitus": "Isometrinen 3/4-rakennus tai tapahtumapaikka",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": {
+        "x": 130,
+        "y": 214,
+        "arvio": true
+      },
+      "hahmo_ruutujako": null,
+      "sha256_16": "c37faf7f0d2afa70",
+      "lahtokansio": "laajennus_v3"
+    },
+    {
+      "tiedostonimi": "kiertue_jarvilaituri.png",
+      "suhteellinen_polku": "laajennus_v3/kiertueet/kiertue_jarvilaituri.png",
+      "koko": {
+        "leveys": 206,
+        "korkeus": 200
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 36.2
+      },
+      "tyyppi": "maamerkki_prop",
+      "kayttotarkoitus": "Kaupunki- tai puistomaamerkki / katukaluste",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": null,
+      "hahmo_ruutujako": null,
+      "sha256_16": "29b95b5780062f49",
+      "lahtokansio": "laajennus_v3"
+    },
+    {
+      "tiedostonimi": "kiertue_lato.png",
+      "suhteellinen_polku": "laajennus_v3/kiertueet/kiertue_lato.png",
+      "koko": {
+        "leveys": 210,
+        "korkeus": 210
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 40.8
+      },
+      "tyyppi": "rakennus",
+      "kayttotarkoitus": "Isometrinen 3/4-rakennus tai tapahtumapaikka",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": {
+        "x": 112,
+        "y": 187,
+        "arvio": true
+      },
+      "hahmo_ruutujako": null,
+      "sha256_16": "0f82c7ab9df86a1d",
+      "lahtokansio": "laajennus_v3"
+    },
+    {
+      "tiedostonimi": "kiertue_pimea_taksi.png",
+      "suhteellinen_polku": "laajennus_v3/kiertueet/kiertue_pimea_taksi.png",
+      "koko": {
+        "leveys": 141,
+        "korkeus": 140
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 61.3
+      },
+      "tyyppi": "ajoneuvo_prop",
+      "kayttotarkoitus": "Kulkuväline / kiertuekalusto",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": null,
+      "hahmo_ruutujako": null,
+      "sha256_16": "be6ac0cb6b9fac4a",
+      "lahtokansio": "laajennus_v3"
+    },
+    {
+      "tiedostonimi": "kiertue_pyora_karry.png",
+      "suhteellinen_polku": "laajennus_v3/kiertueet/kiertue_pyora_karry.png",
+      "koko": {
+        "leveys": 122,
+        "korkeus": 120
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 66.1
+      },
+      "tyyppi": "ajoneuvo_prop",
+      "kayttotarkoitus": "Kulkuväline / kiertuekalusto",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": null,
+      "hahmo_ruutujako": null,
+      "sha256_16": "b6e97f3495177bde",
+      "lahtokansio": "laajennus_v3"
+    },
+    {
+      "tiedostonimi": "kiertue_tallinnan_lautta.png",
+      "suhteellinen_polku": "laajennus_v3/kiertueet/kiertue_tallinnan_lautta.png",
+      "koko": {
+        "leveys": 204,
+        "korkeus": 200
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 62.7
+      },
+      "tyyppi": "ajoneuvo_prop",
+      "kayttotarkoitus": "Kulkuväline / kiertuekalusto",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": null,
+      "hahmo_ruutujako": null,
+      "sha256_16": "6bee0e7512006d41",
+      "lahtokansio": "laajennus_v3"
+    },
+    {
+      "tiedostonimi": "kiertue_yojuna.png",
+      "suhteellinen_polku": "laajennus_v3/kiertueet/kiertue_yojuna.png",
+      "koko": {
+        "leveys": 203,
+        "korkeus": 200
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 67.1
+      },
+      "tyyppi": "ajoneuvo_prop",
+      "kayttotarkoitus": "Kulkuväline / kiertuekalusto",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": null,
+      "hahmo_ruutujako": null,
+      "sha256_16": "cc1aa836c218971a",
+      "lahtokansio": "laajennus_v3"
+    },
+    {
+      "tiedostonimi": "koti_kaksio_studio_sisa.png",
+      "suhteellinen_polku": "laajennus_v3/kodit_festarit/koti_kaksio_studio_sisa.png",
+      "koko": {
+        "leveys": 232,
+        "korkeus": 220
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 35.9
+      },
+      "tyyppi": "sisatila",
+      "kayttotarkoitus": "Sisätilanäkymä / huonekuva",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": null,
+      "hahmo_ruutujako": null,
+      "sha256_16": "785421180a1c94c3",
+      "lahtokansio": "laajennus_v3"
+    },
+    {
+      "tiedostonimi": "koti_lahioyksio_sisa.png",
+      "suhteellinen_polku": "laajennus_v3/kodit_festarit/koti_lahioyksio_sisa.png",
+      "koko": {
+        "leveys": 225,
+        "korkeus": 220
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 33.4
+      },
+      "tyyppi": "sisatila",
+      "kayttotarkoitus": "Sisätilanäkymä / huonekuva",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": null,
+      "hahmo_ruutujako": null,
+      "sha256_16": "39c2c7e1fd6934ff",
+      "lahtokansio": "laajennus_v3"
+    },
+    {
+      "tiedostonimi": "koti_metsamokki_sisa.png",
+      "suhteellinen_polku": "laajennus_v3/kodit_festarit/koti_metsamokki_sisa.png",
+      "koko": {
+        "leveys": 222,
+        "korkeus": 220
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 44.7
+      },
+      "tyyppi": "sisatila",
+      "kayttotarkoitus": "Sisätilanäkymä / huonekuva",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": null,
+      "hahmo_ruutujako": null,
+      "sha256_16": "f0b0d2f85d73230c",
+      "lahtokansio": "laajennus_v3"
+    },
+    {
+      "tiedostonimi": "koti_metsamokki_ulko.png",
+      "suhteellinen_polku": "laajennus_v3/kodit_festarit/koti_metsamokki_ulko.png",
+      "koko": {
+        "leveys": 220,
+        "korkeus": 220
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 38.3
+      },
+      "tyyppi": "rakennus",
+      "kayttotarkoitus": "Isometrinen 3/4-rakennus tai tapahtumapaikka",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": {
+        "x": 96,
+        "y": 201,
+        "arvio": true
+      },
+      "hahmo_ruutujako": null,
+      "sha256_16": "1cec85cd1530e806",
+      "lahtokansio": "laajennus_v3"
+    },
+    {
+      "tiedostonimi": "koti_studiohalli_ikkunoilla.png",
+      "suhteellinen_polku": "laajennus_v3/kodit_festarit/koti_studiohalli_ikkunoilla.png",
+      "koko": {
+        "leveys": 220,
+        "korkeus": 220
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 38.7
+      },
+      "tyyppi": "rakennus",
+      "kayttotarkoitus": "Isometrinen 3/4-rakennus tai tapahtumapaikka",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": {
+        "x": 100,
+        "y": 201,
+        "arvio": true
+      },
+      "hahmo_ruutujako": null,
+      "sha256_16": "ad623e0d5174c525",
+      "lahtokansio": "laajennus_v3"
+    },
+    {
+      "tiedostonimi": "lafka_promootiotoimisto.png",
+      "suhteellinen_polku": "laajennus_v3/kodit_festarit/lafka_promootiotoimisto.png",
+      "koko": {
+        "leveys": 232,
+        "korkeus": 220
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 33.2
+      },
+      "tyyppi": "sisatila",
+      "kayttotarkoitus": "Sisätilanäkymä / huonekuva",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": null,
+      "hahmo_ruutujako": null,
+      "sha256_16": "9ebe814e66f78609",
+      "lahtokansio": "laajennus_v3"
+    },
+    {
+      "tiedostonimi": "omafest_t1_piknik.png",
+      "suhteellinen_polku": "laajennus_v3/kodit_festarit/omafest_t1_piknik.png",
+      "koko": {
+        "leveys": 210,
+        "korkeus": 210
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 45.5
+      },
+      "tyyppi": "rakennus",
+      "kayttotarkoitus": "Isometrinen 3/4-rakennus tai tapahtumapaikka",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": {
+        "x": 95,
+        "y": 186,
+        "arvio": true
+      },
+      "hahmo_ruutujako": null,
+      "sha256_16": "706b5994ffc61b3d",
+      "lahtokansio": "laajennus_v3"
+    },
+    {
+      "tiedostonimi": "omafest_t2_festivaali.png",
+      "suhteellinen_polku": "laajennus_v3/kodit_festarit/omafest_t2_festivaali.png",
+      "koko": {
+        "leveys": 230,
+        "korkeus": 230
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 38.4
+      },
+      "tyyppi": "rakennus",
+      "kayttotarkoitus": "Isometrinen 3/4-rakennus tai tapahtumapaikka",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": {
+        "x": 114,
+        "y": 213,
+        "arvio": true
+      },
+      "hahmo_ruutujako": null,
+      "sha256_16": "a0f9f0e73eb1a8df",
+      "lahtokansio": "laajennus_v3"
+    },
+    {
+      "tiedostonimi": "omafest_t3_jattifestari.png",
+      "suhteellinen_polku": "laajennus_v3/kodit_festarit/omafest_t3_jattifestari.png",
+      "koko": {
+        "leveys": 250,
+        "korkeus": 250
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 41.9
+      },
+      "tyyppi": "rakennus",
+      "kayttotarkoitus": "Isometrinen 3/4-rakennus tai tapahtumapaikka",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": {
+        "x": 124,
+        "y": 234,
+        "arvio": true
+      },
+      "hahmo_ruutujako": null,
+      "sha256_16": "d87649076400e47e",
+      "lahtokansio": "laajennus_v3"
+    },
+    {
+      "tiedostonimi": "hahmo_dj_kuukkeli.png",
+      "suhteellinen_polku": "laajennus_v3/legendat/hahmo_dj_kuukkeli.png",
+      "koko": {
+        "leveys": 264,
+        "korkeus": 120
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 70.7
+      },
+      "tyyppi": "hahmo_4suunta",
+      "kayttotarkoitus": "4-suuntainen pelihahmo/NPC (etuvasen, etuoikea, takavasen, takaoikea)",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": null,
+      "hahmo_ruutujako": {
+        "ruudut": 4,
+        "ruutukoko": "66x120",
+        "jarjestys": [
+          "etuvasen",
+          "etuoikea",
+          "takavasen",
+          "takaoikea"
+        ],
+        "oletus_jalkapiste": {
+          "x": 33,
+          "y": 110
+        },
+        "mitatut_jalkapisteet": [
+          {
+            "ruutu": 1,
+            "x": 32,
+            "y": 110
+          },
+          {
+            "ruutu": 2,
+            "x": 32,
+            "y": 110
+          },
+          {
+            "ruutu": 3,
+            "x": 32,
+            "y": 110
+          },
+          {
+            "ruutu": 4,
+            "x": 32,
+            "y": 110
+          }
+        ]
+      },
+      "sha256_16": "0ee86ca60bd38fcb",
+      "lahtokansio": "laajennus_v3"
+    },
+    {
+      "tiedostonimi": "hahmo_pena.png",
+      "suhteellinen_polku": "laajennus_v3/legendat/hahmo_pena.png",
+      "koko": {
+        "leveys": 264,
+        "korkeus": 120
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 72.8
+      },
+      "tyyppi": "hahmo_4suunta",
+      "kayttotarkoitus": "4-suuntainen pelihahmo/NPC (etuvasen, etuoikea, takavasen, takaoikea)",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": null,
+      "hahmo_ruutujako": {
+        "ruudut": 4,
+        "ruutukoko": "66x120",
+        "jarjestys": [
+          "etuvasen",
+          "etuoikea",
+          "takavasen",
+          "takaoikea"
+        ],
+        "oletus_jalkapiste": {
+          "x": 33,
+          "y": 110
+        },
+        "mitatut_jalkapisteet": [
+          {
+            "ruutu": 1,
+            "x": 32,
+            "y": 110
+          },
+          {
+            "ruutu": 2,
+            "x": 32,
+            "y": 110
+          },
+          {
+            "ruutu": 3,
+            "x": 32,
+            "y": 110
+          },
+          {
+            "ruutu": 4,
+            "x": 32,
+            "y": 110
+          }
+        ]
+      },
+      "sha256_16": "ff0579051f3ece06",
+      "lahtokansio": "laajennus_v3"
+    },
+    {
+      "tiedostonimi": "hahmo_suokaasu.png",
+      "suhteellinen_polku": "laajennus_v3/legendat/hahmo_suokaasu.png",
+      "koko": {
+        "leveys": 264,
+        "korkeus": 120
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 71.8
+      },
+      "tyyppi": "hahmo_4suunta",
+      "kayttotarkoitus": "4-suuntainen pelihahmo/NPC (etuvasen, etuoikea, takavasen, takaoikea)",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": null,
+      "hahmo_ruutujako": {
+        "ruudut": 4,
+        "ruutukoko": "66x120",
+        "jarjestys": [
+          "etuvasen",
+          "etuoikea",
+          "takavasen",
+          "takaoikea"
+        ],
+        "oletus_jalkapiste": {
+          "x": 33,
+          "y": 110
+        },
+        "mitatut_jalkapisteet": [
+          {
+            "ruutu": 1,
+            "x": 32,
+            "y": 110
+          },
+          {
+            "ruutu": 2,
+            "x": 32,
+            "y": 110
+          },
+          {
+            "ruutu": 3,
+            "x": 32,
+            "y": 110
+          },
+          {
+            "ruutu": 4,
+            "x": 32,
+            "y": 110
+          }
+        ]
+      },
+      "sha256_16": "1304643d42e7de8f",
+      "lahtokansio": "laajennus_v3"
+    },
+    {
+      "tiedostonimi": "hahmo_tatti_tapsa.png",
+      "suhteellinen_polku": "laajennus_v3/legendat/hahmo_tatti_tapsa.png",
+      "koko": {
+        "leveys": 264,
+        "korkeus": 120
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 61.1
+      },
+      "tyyppi": "hahmo_4suunta",
+      "kayttotarkoitus": "4-suuntainen pelihahmo/NPC (etuvasen, etuoikea, takavasen, takaoikea)",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": null,
+      "hahmo_ruutujako": {
+        "ruudut": 4,
+        "ruutukoko": "66x120",
+        "jarjestys": [
+          "etuvasen",
+          "etuoikea",
+          "takavasen",
+          "takaoikea"
+        ],
+        "oletus_jalkapiste": {
+          "x": 33,
+          "y": 110
+        },
+        "mitatut_jalkapisteet": [
+          {
+            "ruutu": 1,
+            "x": 32,
+            "y": 110
+          },
+          {
+            "ruutu": 2,
+            "x": 32,
+            "y": 110
+          },
+          {
+            "ruutu": 3,
+            "x": 32,
+            "y": 110
+          },
+          {
+            "ruutu": 4,
+            "x": 32,
+            "y": 110
+          }
+        ]
+      },
+      "sha256_16": "6dbc7b0ebfd7a177",
+      "lahtokansio": "laajennus_v3"
+    },
+    {
+      "tiedostonimi": "hahmo_tomi_maybach.png",
+      "suhteellinen_polku": "laajennus_v3/legendat/hahmo_tomi_maybach.png",
+      "koko": {
+        "leveys": 264,
+        "korkeus": 120
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 73.5
+      },
+      "tyyppi": "hahmo_4suunta",
+      "kayttotarkoitus": "4-suuntainen pelihahmo/NPC (etuvasen, etuoikea, takavasen, takaoikea)",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": null,
+      "hahmo_ruutujako": {
+        "ruudut": 4,
+        "ruutukoko": "66x120",
+        "jarjestys": [
+          "etuvasen",
+          "etuoikea",
+          "takavasen",
+          "takaoikea"
+        ],
+        "oletus_jalkapiste": {
+          "x": 33,
+          "y": 110
+        },
+        "mitatut_jalkapisteet": [
+          {
+            "ruutu": 1,
+            "x": 32,
+            "y": 110
+          },
+          {
+            "ruutu": 2,
+            "x": 32,
+            "y": 110
+          },
+          {
+            "ruutu": 3,
+            "x": 32,
+            "y": 110
+          },
+          {
+            "ruutu": 4,
+            "x": 32,
+            "y": 110
+          }
+        ]
+      },
+      "sha256_16": "b54681a7d21fec9d",
+      "lahtokansio": "laajennus_v3"
+    },
+    {
+      "tiedostonimi": "por_dimmu_porokiri.png",
+      "suhteellinen_polku": "laajennus_v3/legendat/por_dimmu_porokiri.png",
+      "koko": {
+        "leveys": 96,
+        "korkeus": 96
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 38.3
+      },
+      "tyyppi": "muotokuva",
+      "kayttotarkoitus": "Dialogimuotokuva (96x96)",
+      "aiempi_versio_projektissa": [
+        "28_dimmu_porokiri.png"
+      ],
+      "pelitila": "pelissa_aiempi_versio_tama_ehdokas",
+      "oven_kynnys_arvio": null,
+      "hahmo_ruutujako": null,
+      "sha256_16": "2830e319f86e9b32",
+      "lahtokansio": "laajennus_v3"
+    },
+    {
+      "tiedostonimi": "por_dj_kuukkeli.png",
+      "suhteellinen_polku": "laajennus_v3/legendat/por_dj_kuukkeli.png",
+      "koko": {
+        "leveys": 94,
+        "korkeus": 96
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 44.1
+      },
+      "tyyppi": "muotokuva",
+      "kayttotarkoitus": "Dialogimuotokuva (96x96)",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": null,
+      "hahmo_ruutujako": null,
+      "sha256_16": "32f849c782fabe55",
+      "lahtokansio": "laajennus_v3"
+    },
+    {
+      "tiedostonimi": "por_morko_mehilainen.png",
+      "suhteellinen_polku": "laajennus_v3/legendat/por_morko_mehilainen.png",
+      "koko": {
+        "leveys": 96,
+        "korkeus": 96
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 24.6
+      },
+      "tyyppi": "muotokuva",
+      "kayttotarkoitus": "Dialogimuotokuva (96x96)",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": null,
+      "hahmo_ruutujako": null,
+      "sha256_16": "e4eecd8de93c09fa",
+      "lahtokansio": "laajennus_v3"
+    },
+    {
+      "tiedostonimi": "por_pena.png",
+      "suhteellinen_polku": "laajennus_v3/legendat/por_pena.png",
+      "koko": {
+        "leveys": 96,
+        "korkeus": 96
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 40.3
+      },
+      "tyyppi": "muotokuva",
+      "kayttotarkoitus": "Dialogimuotokuva (96x96)",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": null,
+      "hahmo_ruutujako": null,
+      "sha256_16": "474816dda402d96d",
+      "lahtokansio": "laajennus_v3"
+    },
+    {
+      "tiedostonimi": "por_suokaasu.png",
+      "suhteellinen_polku": "laajennus_v3/legendat/por_suokaasu.png",
+      "koko": {
+        "leveys": 96,
+        "korkeus": 96
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 38.2
+      },
+      "tyyppi": "muotokuva",
+      "kayttotarkoitus": "Dialogimuotokuva (96x96)",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": null,
+      "hahmo_ruutujako": null,
+      "sha256_16": "b7e325cce3e3aa85",
+      "lahtokansio": "laajennus_v3"
+    },
+    {
+      "tiedostonimi": "por_tatti_tapsa.png",
+      "suhteellinen_polku": "laajennus_v3/legendat/por_tatti_tapsa.png",
+      "koko": {
+        "leveys": 96,
+        "korkeus": 96
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 31.3
+      },
+      "tyyppi": "muotokuva",
+      "kayttotarkoitus": "Dialogimuotokuva (96x96)",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": null,
+      "hahmo_ruutujako": null,
+      "sha256_16": "3adf43cba7a38e00",
+      "lahtokansio": "laajennus_v3"
+    },
+    {
+      "tiedostonimi": "por_tomi_maybach.png",
+      "suhteellinen_polku": "laajennus_v3/legendat/por_tomi_maybach.png",
+      "koko": {
+        "leveys": 96,
+        "korkeus": 95
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 42.2
+      },
+      "tyyppi": "muotokuva",
+      "kayttotarkoitus": "Dialogimuotokuva (96x96)",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": null,
+      "hahmo_ruutujako": null,
+      "sha256_16": "6030c5b6be0c469f",
+      "lahtokansio": "laajennus_v3"
+    },
+    {
+      "tiedostonimi": "badge_kellarin_toivo.png",
+      "suhteellinen_polku": "laajennus_v3/merkit_ikonit/badge_kellarin_toivo.png",
+      "koko": {
+        "leveys": 61,
+        "korkeus": 64
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 33.8
+      },
+      "tyyppi": "ikoni",
+      "kayttotarkoitus": "UI-, esine-, mainetaso- tai kollektiivi-ikoni (64x64)",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": null,
+      "hahmo_ruutujako": null,
+      "sha256_16": "87b52a478875108b",
+      "lahtokansio": "laajennus_v3"
+    },
+    {
+      "tiedostonimi": "badge_kulttisuosikki.png",
+      "suhteellinen_polku": "laajennus_v3/merkit_ikonit/badge_kulttisuosikki.png",
+      "koko": {
+        "leveys": 63,
+        "korkeus": 64
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 36.1
+      },
+      "tyyppi": "ikoni",
+      "kayttotarkoitus": "UI-, esine-, mainetaso- tai kollektiivi-ikoni (64x64)",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": null,
+      "hahmo_ruutujako": null,
+      "sha256_16": "692a49083e828532",
+      "lahtokansio": "laajennus_v3"
+    },
+    {
+      "tiedostonimi": "badge_legenda.png",
+      "suhteellinen_polku": "laajennus_v3/merkit_ikonit/badge_legenda.png",
+      "koko": {
+        "leveys": 64,
+        "korkeus": 64
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 43.9
+      },
+      "tyyppi": "ikoni",
+      "kayttotarkoitus": "UI-, esine-, mainetaso- tai kollektiivi-ikoni (64x64)",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": null,
+      "hahmo_ruutujako": null,
+      "sha256_16": "0c7e07c1baef3adf",
+      "lahtokansio": "laajennus_v3"
+    },
+    {
+      "tiedostonimi": "badge_metsan_aani.png",
+      "suhteellinen_polku": "laajennus_v3/merkit_ikonit/badge_metsan_aani.png",
+      "koko": {
+        "leveys": 64,
+        "korkeus": 64
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 34.9
+      },
+      "tyyppi": "ikoni",
+      "kayttotarkoitus": "UI-, esine-, mainetaso- tai kollektiivi-ikoni (64x64)",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": null,
+      "hahmo_ruutujako": null,
+      "sha256_16": "65789201b40102bc",
+      "lahtokansio": "laajennus_v3"
+    },
+    {
+      "tiedostonimi": "badge_skenenimi.png",
+      "suhteellinen_polku": "laajennus_v3/merkit_ikonit/badge_skenenimi.png",
+      "koko": {
+        "leveys": 64,
+        "korkeus": 64
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 35.9
+      },
+      "tyyppi": "ikoni",
+      "kayttotarkoitus": "UI-, esine-, mainetaso- tai kollektiivi-ikoni (64x64)",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": null,
+      "hahmo_ruutujako": null,
+      "sha256_16": "5d5bf3305ab6db7b",
+      "lahtokansio": "laajennus_v3"
+    },
+    {
+      "tiedostonimi": "badge_tuntematon.png",
+      "suhteellinen_polku": "laajennus_v3/merkit_ikonit/badge_tuntematon.png",
+      "koko": {
+        "leveys": 64,
+        "korkeus": 63
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 41.5
+      },
+      "tyyppi": "ikoni",
+      "kayttotarkoitus": "UI-, esine-, mainetaso- tai kollektiivi-ikoni (64x64)",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": null,
+      "hahmo_ruutujako": null,
+      "sha256_16": "fb2b738ca12a146d",
+      "lahtokansio": "laajennus_v3"
+    },
+    {
+      "tiedostonimi": "ikon_emas_akasha.png",
+      "suhteellinen_polku": "laajennus_v3/merkit_ikonit/ikon_emas_akasha.png",
+      "koko": {
+        "leveys": 63,
+        "korkeus": 64
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 51.0
+      },
+      "tyyppi": "ikoni",
+      "kayttotarkoitus": "UI-, esine-, mainetaso- tai kollektiivi-ikoni (64x64)",
+      "aiempi_versio_projektissa": [
+        "53_studio_emas_akasha.png"
+      ],
+      "pelitila": "pelissa_aiempi_versio_tama_ehdokas",
+      "oven_kynnys_arvio": null,
+      "hahmo_ruutujako": null,
+      "sha256_16": "e0ab85bd91b99076",
+      "lahtokansio": "laajennus_v3"
+    },
+    {
+      "tiedostonimi": "ikon_epatikis_pinssi.png",
+      "suhteellinen_polku": "laajennus_v3/merkit_ikonit/ikon_epatikis_pinssi.png",
+      "koko": {
+        "leveys": 64,
+        "korkeus": 63
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 43.7
+      },
+      "tyyppi": "ikoni",
+      "kayttotarkoitus": "UI-, esine-, mainetaso- tai kollektiivi-ikoni (64x64)",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": null,
+      "hahmo_ruutujako": null,
+      "sha256_16": "d4fc90dc0811d055",
+      "lahtokansio": "laajennus_v3"
+    },
+    {
+      "tiedostonimi": "ikon_kolmio_kollektiivi.png",
+      "suhteellinen_polku": "laajennus_v3/merkit_ikonit/ikon_kolmio_kollektiivi.png",
+      "koko": {
+        "leveys": 64,
+        "korkeus": 62
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 52.9
+      },
+      "tyyppi": "ikoni",
+      "kayttotarkoitus": "UI-, esine-, mainetaso- tai kollektiivi-ikoni (64x64)",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": null,
+      "hahmo_ruutujako": null,
+      "sha256_16": "e311b94e8f83e645",
+      "lahtokansio": "laajennus_v3"
+    },
+    {
+      "tiedostonimi": "ikon_suopursu_lehti.png",
+      "suhteellinen_polku": "laajennus_v3/merkit_ikonit/ikon_suopursu_lehti.png",
+      "koko": {
+        "leveys": 59,
+        "korkeus": 64
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 22.5
+      },
+      "tyyppi": "ikoni",
+      "kayttotarkoitus": "UI-, esine-, mainetaso- tai kollektiivi-ikoni (64x64)",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": null,
+      "hahmo_ruutujako": null,
+      "sha256_16": "f08f93625a40d09c",
+      "lahtokansio": "laajennus_v3"
+    },
+    {
+      "tiedostonimi": "luonto_hirvi.png",
+      "suhteellinen_polku": "laajennus_v3/metsa_luonto/luonto_hirvi.png",
+      "koko": {
+        "leveys": 140,
+        "korkeus": 137
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 60.1
+      },
+      "tyyppi": "luonto_prop",
+      "kayttotarkoitus": "Metsäluonto, eläin tai karttadetalji",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": null,
+      "hahmo_ruutujako": null,
+      "sha256_16": "defb53a7f0986f97",
+      "lahtokansio": "laajennus_v3"
+    },
+    {
+      "tiedostonimi": "luonto_karhu.png",
+      "suhteellinen_polku": "laajennus_v3/metsa_luonto/luonto_karhu.png",
+      "koko": {
+        "leveys": 123,
+        "korkeus": 120
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 51.5
+      },
+      "tyyppi": "luonto_prop",
+      "kayttotarkoitus": "Metsäluonto, eläin tai karttadetalji",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": null,
+      "hahmo_ruutujako": null,
+      "sha256_16": "ef246ff4b4505631",
+      "lahtokansio": "laajennus_v3"
+    },
+    {
+      "tiedostonimi": "luonto_kettu.png",
+      "suhteellinen_polku": "laajennus_v3/metsa_luonto/luonto_kettu.png",
+      "koko": {
+        "leveys": 87,
+        "korkeus": 90
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 67.8
+      },
+      "tyyppi": "luonto_prop",
+      "kayttotarkoitus": "Metsäluonto, eläin tai karttadetalji",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": null,
+      "hahmo_ruutujako": null,
+      "sha256_16": "f9df48ca5986135e",
+      "lahtokansio": "laajennus_v3"
+    },
+    {
+      "tiedostonimi": "luonto_kevat_koivu.png",
+      "suhteellinen_polku": "laajennus_v3/metsa_luonto/luonto_kevat_koivu.png",
+      "koko": {
+        "leveys": 160,
+        "korkeus": 160
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 63.0
+      },
+      "tyyppi": "luonto_prop",
+      "kayttotarkoitus": "Metsäluonto, eläin tai karttadetalji",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": null,
+      "hahmo_ruutujako": null,
+      "sha256_16": "3b67f594709ee532",
+      "lahtokansio": "laajennus_v3"
+    },
+    {
+      "tiedostonimi": "luonto_luminen_kuusi.png",
+      "suhteellinen_polku": "laajennus_v3/metsa_luonto/luonto_luminen_kuusi.png",
+      "koko": {
+        "leveys": 150,
+        "korkeus": 160
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 61.7
+      },
+      "tyyppi": "luonto_prop",
+      "kayttotarkoitus": "Metsäluonto, eläin tai karttadetalji",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": null,
+      "hahmo_ruutujako": null,
+      "sha256_16": "3028fc9bfc381c9f",
+      "lahtokansio": "laajennus_v3"
+    },
+    {
+      "tiedostonimi": "luonto_reivi_kaapelikela.png",
+      "suhteellinen_polku": "laajennus_v3/metsa_luonto/luonto_reivi_kaapelikela.png",
+      "koko": {
+        "leveys": 144,
+        "korkeus": 140
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 49.7
+      },
+      "tyyppi": "luonto_prop",
+      "kayttotarkoitus": "Metsäluonto, eläin tai karttadetalji",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": null,
+      "hahmo_ruutujako": null,
+      "sha256_16": "068bca4020f2007e",
+      "lahtokansio": "laajennus_v3"
+    },
+    {
+      "tiedostonimi": "luonto_ruska_koivu.png",
+      "suhteellinen_polku": "laajennus_v3/metsa_luonto/luonto_ruska_koivu.png",
+      "koko": {
+        "leveys": 160,
+        "korkeus": 160
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 67.4
+      },
+      "tyyppi": "luonto_prop",
+      "kayttotarkoitus": "Metsäluonto, eläin tai karttadetalji",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": null,
+      "hahmo_ruutujako": null,
+      "sha256_16": "9e0a36959029fefd",
+      "lahtokansio": "laajennus_v3"
+    },
+    {
+      "tiedostonimi": "luonto_suo_pitkospuut.png",
+      "suhteellinen_polku": "laajennus_v3/metsa_luonto/luonto_suo_pitkospuut.png",
+      "koko": {
+        "leveys": 182,
+        "korkeus": 180
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 60.2
+      },
+      "tyyppi": "luonto_prop",
+      "kayttotarkoitus": "Metsäluonto, eläin tai karttadetalji",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": null,
+      "hahmo_ruutujako": null,
+      "sha256_16": "8c1e4ce2f2006c7f",
+      "lahtokansio": "laajennus_v3"
+    },
+    {
+      "tiedostonimi": "luonto_uv_sienikeha.png",
+      "suhteellinen_polku": "laajennus_v3/metsa_luonto/luonto_uv_sienikeha.png",
+      "koko": {
+        "leveys": 153,
+        "korkeus": 150
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 61.7
+      },
+      "tyyppi": "luonto_prop",
+      "kayttotarkoitus": "Metsäluonto, eläin tai karttadetalji",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": null,
+      "hahmo_ruutujako": null,
+      "sha256_16": "2514df7bb65d22da",
+      "lahtokansio": "laajennus_v3"
+    },
+    {
+      "tiedostonimi": "luonto_yopollo.png",
+      "suhteellinen_polku": "laajennus_v3/metsa_luonto/luonto_yopollo.png",
+      "koko": {
+        "leveys": 100,
+        "korkeus": 100
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 64.2
+      },
+      "tyyppi": "luonto_prop",
+      "kayttotarkoitus": "Metsäluonto, eläin tai karttadetalji",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": null,
+      "hahmo_ruutujako": null,
+      "sha256_16": "f4d6b403e6d91801",
+      "lahtokansio": "laajennus_v3"
+    },
+    {
+      "tiedostonimi": "gear_fx_t1.png",
+      "suhteellinen_polku": "laajennus_v3/studio_laitteet/gear_fx_t1.png",
+      "koko": {
+        "leveys": 89,
+        "korkeus": 90
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 43.1
+      },
+      "tyyppi": "studiolaite",
+      "kayttotarkoitus": "Studiolaitteen kehitystaso / erikoissyna",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": null,
+      "hahmo_ruutujako": null,
+      "sha256_16": "317d0e43ca129ba6",
+      "lahtokansio": "laajennus_v3"
+    },
+    {
+      "tiedostonimi": "gear_fx_t2.png",
+      "suhteellinen_polku": "laajennus_v3/studio_laitteet/gear_fx_t2.png",
+      "koko": {
+        "leveys": 138,
+        "korkeus": 140
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 39.0
+      },
+      "tyyppi": "studiolaite",
+      "kayttotarkoitus": "Studiolaitteen kehitystaso / erikoissyna",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": null,
+      "hahmo_ruutujako": null,
+      "sha256_16": "ffeba959a5f28065",
+      "lahtokansio": "laajennus_v3"
+    },
+    {
+      "tiedostonimi": "gear_fx_t3_ehon.png",
+      "suhteellinen_polku": "laajennus_v3/studio_laitteet/gear_fx_t3_ehon.png",
+      "koko": {
+        "leveys": 131,
+        "korkeus": 130
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 44.1
+      },
+      "tyyppi": "studiolaite",
+      "kayttotarkoitus": "Studiolaitteen kehitystaso / erikoissyna",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": null,
+      "hahmo_ruutujako": null,
+      "sha256_16": "d1bea5fbff84f15d",
+      "lahtokansio": "laajennus_v3"
+    },
+    {
+      "tiedostonimi": "gear_kelanauhuri.png",
+      "suhteellinen_polku": "laajennus_v3/studio_laitteet/gear_kelanauhuri.png",
+      "koko": {
+        "leveys": 140,
+        "korkeus": 148
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 38.5
+      },
+      "tyyppi": "studiolaite",
+      "kayttotarkoitus": "Studiolaitteen kehitystaso / erikoissyna",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": null,
+      "hahmo_ruutujako": null,
+      "sha256_16": "f9f9ab8314153297",
+      "lahtokansio": "laajennus_v3"
+    },
+    {
+      "tiedostonimi": "gear_mon_t1.png",
+      "suhteellinen_polku": "laajennus_v3/studio_laitteet/gear_mon_t1.png",
+      "koko": {
+        "leveys": 101,
+        "korkeus": 100
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 53.7
+      },
+      "tyyppi": "studiolaite",
+      "kayttotarkoitus": "Studiolaitteen kehitystaso / erikoissyna",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": null,
+      "hahmo_ruutujako": null,
+      "sha256_16": "19416dd39aba88f2",
+      "lahtokansio": "laajennus_v3"
+    },
+    {
+      "tiedostonimi": "gear_mon_t2.png",
+      "suhteellinen_polku": "laajennus_v3/studio_laitteet/gear_mon_t2.png",
+      "koko": {
+        "leveys": 109,
+        "korkeus": 110
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 33.5
+      },
+      "tyyppi": "studiolaite",
+      "kayttotarkoitus": "Studiolaitteen kehitystaso / erikoissyna",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": null,
+      "hahmo_ruutujako": null,
+      "sha256_16": "ecfc212468b27abd",
+      "lahtokansio": "laajennus_v3"
+    },
+    {
+      "tiedostonimi": "gear_mon_t3.png",
+      "suhteellinen_polku": "laajennus_v3/studio_laitteet/gear_mon_t3.png",
+      "koko": {
+        "leveys": 142,
+        "korkeus": 140
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 46.8
+      },
+      "tyyppi": "studiolaite",
+      "kayttotarkoitus": "Studiolaitteen kehitystaso / erikoissyna",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": null,
+      "hahmo_ruutujako": null,
+      "sha256_16": "56247df78a38dac6",
+      "lahtokansio": "laajennus_v3"
+    },
+    {
+      "tiedostonimi": "gear_rumpukone.png",
+      "suhteellinen_polku": "laajennus_v3/studio_laitteet/gear_rumpukone.png",
+      "koko": {
+        "leveys": 105,
+        "korkeus": 100
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 57.1
+      },
+      "tyyppi": "studiolaite",
+      "kayttotarkoitus": "Studiolaitteen kehitystaso / erikoissyna",
+      "aiempi_versio_projektissa": [
+        "46_studio_rumpukone.png"
+      ],
+      "pelitila": "pelissa_aiempi_versio_tama_ehdokas",
+      "oven_kynnys_arvio": null,
+      "hahmo_ruutujako": null,
+      "sha256_16": "d0033884ffac376d",
+      "lahtokansio": "laajennus_v3"
+    },
+    {
+      "tiedostonimi": "gear_synth_t1.png",
+      "suhteellinen_polku": "laajennus_v3/studio_laitteet/gear_synth_t1.png",
+      "koko": {
+        "leveys": 101,
+        "korkeus": 100
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 56.9
+      },
+      "tyyppi": "studiolaite",
+      "kayttotarkoitus": "Studiolaitteen kehitystaso / erikoissyna",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": null,
+      "hahmo_ruutujako": null,
+      "sha256_16": "ec6a878da23089d0",
+      "lahtokansio": "laajennus_v3"
+    },
+    {
+      "tiedostonimi": "gear_synth_t2.png",
+      "suhteellinen_polku": "laajennus_v3/studio_laitteet/gear_synth_t2.png",
+      "koko": {
+        "leveys": 122,
+        "korkeus": 120
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 54.6
+      },
+      "tyyppi": "studiolaite",
+      "kayttotarkoitus": "Studiolaitteen kehitystaso / erikoissyna",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": null,
+      "hahmo_ruutujako": null,
+      "sha256_16": "df90f8c5f3de2daa",
+      "lahtokansio": "laajennus_v3"
+    },
+    {
+      "tiedostonimi": "gear_synth_t3.png",
+      "suhteellinen_polku": "laajennus_v3/studio_laitteet/gear_synth_t3.png",
+      "koko": {
+        "leveys": 150,
+        "korkeus": 150
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 31.4
+      },
+      "tyyppi": "studiolaite",
+      "kayttotarkoitus": "Studiolaitteen kehitystaso / erikoissyna",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": null,
+      "hahmo_ruutujako": null,
+      "sha256_16": "c769dac3704b0f32",
+      "lahtokansio": "laajennus_v3"
+    },
+    {
+      "tiedostonimi": "gear_synth_t4_muuk313.png",
+      "suhteellinen_polku": "laajennus_v3/studio_laitteet/gear_synth_t4_muuk313.png",
+      "koko": {
+        "leveys": 152,
+        "korkeus": 150
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 33.0
+      },
+      "tyyppi": "studiolaite",
+      "kayttotarkoitus": "Studiolaitteen kehitystaso / erikoissyna",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": null,
+      "hahmo_ruutujako": null,
+      "sha256_16": "d119401513be15d6",
+      "lahtokansio": "laajennus_v3"
+    },
+    {
+      "tiedostonimi": "ulk_goa_basaari.png",
+      "suhteellinen_polku": "laajennus_v3/ulkomaat/ulk_goa_basaari.png",
+      "koko": {
+        "leveys": 181,
+        "korkeus": 180
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 34.4
+      },
+      "tyyppi": "rakennus",
+      "kayttotarkoitus": "Isometrinen 3/4-rakennus tai tapahtumapaikka",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": {
+        "x": 40,
+        "y": 174,
+        "arvio": true
+      },
+      "hahmo_ruutujako": null,
+      "sha256_16": "4bf3e716e3670fcd",
+      "lahtokansio": "laajennus_v3"
+    },
+    {
+      "tiedostonimi": "ulk_goa_rantalava.png",
+      "suhteellinen_polku": "laajennus_v3/ulkomaat/ulk_goa_rantalava.png",
+      "koko": {
+        "leveys": 220,
+        "korkeus": 220
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 34.4
+      },
+      "tyyppi": "rakennus",
+      "kayttotarkoitus": "Isometrinen 3/4-rakennus tai tapahtumapaikka",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": {
+        "x": 100,
+        "y": 212,
+        "arvio": true
+      },
+      "hahmo_ruutujako": null,
+      "sha256_16": "0181129ab1768209",
+      "lahtokansio": "laajennus_v3"
+    },
+    {
+      "tiedostonimi": "ulk_goa_skootterit.png",
+      "suhteellinen_polku": "laajennus_v3/ulkomaat/ulk_goa_skootterit.png",
+      "koko": {
+        "leveys": 180,
+        "korkeus": 180
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 40.7
+      },
+      "tyyppi": "ajoneuvo_prop",
+      "kayttotarkoitus": "Kulkuväline / kiertuekalusto",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": null,
+      "hahmo_ruutujako": null,
+      "sha256_16": "7f30b19e900d9484",
+      "lahtokansio": "laajennus_v3"
+    },
+    {
+      "tiedostonimi": "ulk_himalaja_lippupolku.png",
+      "suhteellinen_polku": "laajennus_v3/ulkomaat/ulk_himalaja_lippupolku.png",
+      "koko": {
+        "leveys": 182,
+        "korkeus": 180
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 55.8
+      },
+      "tyyppi": "maamerkki_prop",
+      "kayttotarkoitus": "Kaupunki- tai puistomaamerkki / katukaluste",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": null,
+      "hahmo_ruutujako": null,
+      "sha256_16": "509a40d12650cfeb",
+      "lahtokansio": "laajennus_v3"
+    },
+    {
+      "tiedostonimi": "ulk_himalaja_teetupa.png",
+      "suhteellinen_polku": "laajennus_v3/ulkomaat/ulk_himalaja_teetupa.png",
+      "koko": {
+        "leveys": 214,
+        "korkeus": 210
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 32.9
+      },
+      "tyyppi": "rakennus",
+      "kayttotarkoitus": "Isometrinen 3/4-rakennus tai tapahtumapaikka",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": {
+        "x": 95,
+        "y": 204,
+        "arvio": true
+      },
+      "hahmo_ruutujako": null,
+      "sha256_16": "0ca829538dfa4ebb",
+      "lahtokansio": "laajennus_v3"
+    },
+    {
+      "tiedostonimi": "ulk_israel_aavikkoteltta.png",
+      "suhteellinen_polku": "laajennus_v3/ulkomaat/ulk_israel_aavikkoteltta.png",
+      "koko": {
+        "leveys": 214,
+        "korkeus": 210
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 51.5
+      },
+      "tyyppi": "rakennus",
+      "kayttotarkoitus": "Isometrinen 3/4-rakennus tai tapahtumapaikka",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": {
+        "x": 104,
+        "y": 175,
+        "arvio": true
+      },
+      "hahmo_ruutujako": null,
+      "sha256_16": "ee16d35964a9f891",
+      "lahtokansio": "laajennus_v3"
+    },
+    {
+      "tiedostonimi": "ulk_israel_rantakahvila.png",
+      "suhteellinen_polku": "laajennus_v3/ulkomaat/ulk_israel_rantakahvila.png",
+      "koko": {
+        "leveys": 220,
+        "korkeus": 220
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 34.4
+      },
+      "tyyppi": "rakennus",
+      "kayttotarkoitus": "Isometrinen 3/4-rakennus tai tapahtumapaikka",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": {
+        "x": 88,
+        "y": 214,
+        "arvio": true
+      },
+      "hahmo_ruutujako": null,
+      "sha256_16": "e2385b508a7251dd",
+      "lahtokansio": "laajennus_v3"
+    },
+    {
+      "tiedostonimi": "ulk_japani_izakaya_klubi.png",
+      "suhteellinen_polku": "laajennus_v3/ulkomaat/ulk_japani_izakaya_klubi.png",
+      "koko": {
+        "leveys": 232,
+        "korkeus": 230
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 29.4
+      },
+      "tyyppi": "rakennus",
+      "kayttotarkoitus": "Isometrinen 3/4-rakennus tai tapahtumapaikka",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": {
+        "x": 127,
+        "y": 224,
+        "arvio": true
+      },
+      "hahmo_ruutujako": null,
+      "sha256_16": "e59191c651e12c37",
+      "lahtokansio": "laajennus_v3"
+    },
+    {
+      "tiedostonimi": "ulk_japani_onsen.png",
+      "suhteellinen_polku": "laajennus_v3/ulkomaat/ulk_japani_onsen.png",
+      "koko": {
+        "leveys": 212,
+        "korkeus": 210
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 44.3
+      },
+      "tyyppi": "rakennus",
+      "kayttotarkoitus": "Isometrinen 3/4-rakennus tai tapahtumapaikka",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": {
+        "x": 108,
+        "y": 182,
+        "arvio": true
+      },
+      "hahmo_ruutujako": null,
+      "sha256_16": "8d848bd4f7ac2f80",
+      "lahtokansio": "laajennus_v3"
+    },
+    {
+      "tiedostonimi": "ulk_tallinna_terminaali.png",
+      "suhteellinen_polku": "laajennus_v3/ulkomaat/ulk_tallinna_terminaali.png",
+      "koko": {
+        "leveys": 215,
+        "korkeus": 210
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 55.0
+      },
+      "tyyppi": "rakennus",
+      "kayttotarkoitus": "Isometrinen 3/4-rakennus tai tapahtumapaikka",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": {
+        "x": 70,
+        "y": 187,
+        "arvio": true
+      },
+      "hahmo_ruutujako": null,
+      "sha256_16": "fbb451f0cab98593",
+      "lahtokansio": "laajennus_v3"
+    },
+    {
+      "tiedostonimi": "ulk_tallinna_vanhakaupunki.png",
+      "suhteellinen_polku": "laajennus_v3/ulkomaat/ulk_tallinna_vanhakaupunki.png",
+      "koko": {
+        "leveys": 230,
+        "korkeus": 230
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 42.8
+      },
+      "tyyppi": "rakennus",
+      "kayttotarkoitus": "Isometrinen 3/4-rakennus tai tapahtumapaikka",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": {
+        "x": 72,
+        "y": 225,
+        "arvio": true
+      },
+      "hahmo_ruutujako": null,
+      "sha256_16": "31a07fe2ae94192d",
+      "lahtokansio": "laajennus_v3"
+    },
+    {
+      "tiedostonimi": "ulk_turkki_basaari.png",
+      "suhteellinen_polku": "laajennus_v3/ulkomaat/ulk_turkki_basaari.png",
+      "koko": {
+        "leveys": 180,
+        "korkeus": 180
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 33.2
+      },
+      "tyyppi": "rakennus",
+      "kayttotarkoitus": "Isometrinen 3/4-rakennus tai tapahtumapaikka",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": {
+        "x": 93,
+        "y": 172,
+        "arvio": true
+      },
+      "hahmo_ruutujako": null,
+      "sha256_16": "6374b611eabb2d68",
+      "lahtokansio": "laajennus_v3"
+    },
+    {
+      "tiedostonimi": "ulk_turkki_kivitalo.png",
+      "suhteellinen_polku": "laajennus_v3/ulkomaat/ulk_turkki_kivitalo.png",
+      "koko": {
+        "leveys": 218,
+        "korkeus": 220
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 27.0
+      },
+      "tyyppi": "rakennus",
+      "kayttotarkoitus": "Isometrinen 3/4-rakennus tai tapahtumapaikka",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": {
+        "x": 94,
+        "y": 213,
+        "arvio": true
+      },
+      "hahmo_ruutujako": null,
+      "sha256_16": "a034efd630dba75d",
+      "lahtokansio": "laajennus_v3"
+    },
+    {
+      "tiedostonimi": "ulk_turkki_rauniolava.png",
+      "suhteellinen_polku": "laajennus_v3/ulkomaat/ulk_turkki_rauniolava.png",
+      "koko": {
+        "leveys": 228,
+        "korkeus": 220
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 32.1
+      },
+      "tyyppi": "rakennus",
+      "kayttotarkoitus": "Isometrinen 3/4-rakennus tai tapahtumapaikka",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": {
+        "x": 104,
+        "y": 214,
+        "arvio": true
+      },
+      "hahmo_ruutujako": null,
+      "sha256_16": "f719c98d92e64b33",
+      "lahtokansio": "laajennus_v3"
+    },
+    {
+      "tiedostonimi": "prop_traktori_punainen.png",
+      "suhteellinen_polku": "laajennus_v4/ajoneuvot_propit/prop_traktori_punainen.png",
+      "koko": {
+        "leveys": 158,
+        "korkeus": 150
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 45.1
+      },
+      "tyyppi": "rakennus",
+      "kayttotarkoitus": "Isometrinen 3/4-rakennus tai tapahtumapaikka",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": {
+        "x": 62,
+        "y": 145,
+        "arvio": true
+      },
+      "hahmo_ruutujako": null,
+      "sha256_16": "15f17732f5248bbe",
+      "lahtokansio": "laajennus_v4"
+    },
+    {
+      "tiedostonimi": "oulu_ainola_vanha_museo.png",
+      "suhteellinen_polku": "laajennus_v4/oulu_mega/oulu_ainola_vanha_museo.png",
+      "koko": {
+        "leveys": 232,
+        "korkeus": 230
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 44.9
+      },
+      "tyyppi": "rakennus",
+      "kayttotarkoitus": "Isometrinen 3/4-rakennus tai tapahtumapaikka",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": {
+        "x": 152,
+        "y": 202,
+        "arvio": true
+      },
+      "hahmo_ruutujako": null,
+      "sha256_16": "71af2617b615d208",
+      "lahtokansio": "laajennus_v4"
+    },
+    {
+      "tiedostonimi": "oulu_ainolanpuisto_lava.png",
+      "suhteellinen_polku": "laajennus_v4/oulu_mega/oulu_ainolanpuisto_lava.png",
+      "koko": {
+        "leveys": 220,
+        "korkeus": 220
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 36.4
+      },
+      "tyyppi": "rakennus",
+      "kayttotarkoitus": "Isometrinen 3/4-rakennus tai tapahtumapaikka",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": {
+        "x": 112,
+        "y": 200,
+        "arvio": true
+      },
+      "hahmo_ruutujako": null,
+      "sha256_16": "740ff75ba14c7d00",
+      "lahtokansio": "laajennus_v4"
+    },
+    {
+      "tiedostonimi": "oulu_betoni_oulu_sana.png",
+      "suhteellinen_polku": "laajennus_v4/oulu_mega/oulu_betoni_oulu_sana.png",
+      "koko": {
+        "leveys": 144,
+        "korkeus": 140
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 56.9
+      },
+      "tyyppi": "maamerkki_prop",
+      "kayttotarkoitus": "Kaupunki- tai puistomaamerkki / katukaluste",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": null,
+      "hahmo_ruutujako": null,
+      "sha256_16": "0adfd64a4f8984e9",
+      "lahtokansio": "laajennus_v4"
+    },
+    {
+      "tiedostonimi": "oulu_kasvihuone_kiikku.png",
+      "suhteellinen_polku": "laajennus_v4/oulu_mega/oulu_kasvihuone_kiikku.png",
+      "koko": {
+        "leveys": 200,
+        "korkeus": 200
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 45.8
+      },
+      "tyyppi": "rakennus",
+      "kayttotarkoitus": "Isometrinen 3/4-rakennus tai tapahtumapaikka",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": {
+        "x": 82,
+        "y": 181,
+        "arvio": true
+      },
+      "hahmo_ruutujako": null,
+      "sha256_16": "6a170f5701a6eddc",
+      "lahtokansio": "laajennus_v4"
+    },
+    {
+      "tiedostonimi": "oulu_keskusta_korkea_talo_1.png",
+      "suhteellinen_polku": "laajennus_v4/oulu_mega/oulu_keskusta_korkea_talo_1.png",
+      "koko": {
+        "leveys": 220,
+        "korkeus": 223
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 50.6
+      },
+      "tyyppi": "rakennus",
+      "kayttotarkoitus": "Isometrinen 3/4-rakennus tai tapahtumapaikka",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": {
+        "x": 96,
+        "y": 218,
+        "arvio": true
+      },
+      "hahmo_ruutujako": null,
+      "sha256_16": "cddb516768e3b2fc",
+      "lahtokansio": "laajennus_v4"
+    },
+    {
+      "tiedostonimi": "oulu_keskusta_korkea_talo_2.png",
+      "suhteellinen_polku": "laajennus_v4/oulu_mega/oulu_keskusta_korkea_talo_2.png",
+      "koko": {
+        "leveys": 220,
+        "korkeus": 227
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 37.3
+      },
+      "tyyppi": "rakennus",
+      "kayttotarkoitus": "Isometrinen 3/4-rakennus tai tapahtumapaikka",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": {
+        "x": 83,
+        "y": 222,
+        "arvio": true
+      },
+      "hahmo_ruutujako": null,
+      "sha256_16": "3f6be586091cc9fa",
+      "lahtokansio": "laajennus_v4"
+    },
+    {
+      "tiedostonimi": "oulu_patosilta.png",
+      "suhteellinen_polku": "laajennus_v4/oulu_mega/oulu_patosilta.png",
+      "koko": {
+        "leveys": 187,
+        "korkeus": 180
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 42.5
+      },
+      "tyyppi": "maamerkki_prop",
+      "kayttotarkoitus": "Kaupunki- tai puistomaamerkki / katukaluste",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": null,
+      "hahmo_ruutujako": null,
+      "sha256_16": "c55e9856d4ab23fb",
+      "lahtokansio": "laajennus_v4"
+    },
+    {
+      "tiedostonimi": "oulu_pikisaari_puutalo.png",
+      "suhteellinen_polku": "laajennus_v4/oulu_mega/oulu_pikisaari_puutalo.png",
+      "koko": {
+        "leveys": 214,
+        "korkeus": 210
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 40.7
+      },
+      "tyyppi": "rakennus",
+      "kayttotarkoitus": "Isometrinen 3/4-rakennus tai tapahtumapaikka",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": {
+        "x": 98,
+        "y": 194,
+        "arvio": true
+      },
+      "hahmo_ruutujako": null,
+      "sha256_16": "cbb65742ec11230b",
+      "lahtokansio": "laajennus_v4"
+    },
+    {
+      "tiedostonimi": "oulu_puisto_oktagon_katos.png",
+      "suhteellinen_polku": "laajennus_v4/oulu_mega/oulu_puisto_oktagon_katos.png",
+      "koko": {
+        "leveys": 170,
+        "korkeus": 172
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 46.7
+      },
+      "tyyppi": "maamerkki_prop",
+      "kayttotarkoitus": "Kaupunki- tai puistomaamerkki / katukaluste",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": null,
+      "hahmo_ruutujako": null,
+      "sha256_16": "6d4b1815c2e9e7f9",
+      "lahtokansio": "laajennus_v4"
+    },
+    {
+      "tiedostonimi": "oulu_puisto_suihkulahde.png",
+      "suhteellinen_polku": "laajennus_v4/oulu_mega/oulu_puisto_suihkulahde.png",
+      "koko": {
+        "leveys": 160,
+        "korkeus": 160
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 49.6
+      },
+      "tyyppi": "maamerkki_prop",
+      "kayttotarkoitus": "Kaupunki- tai puistomaamerkki / katukaluste",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": null,
+      "hahmo_ruutujako": null,
+      "sha256_16": "325cc2b868a31f04",
+      "lahtokansio": "laajennus_v4"
+    },
+    {
+      "tiedostonimi": "oulu_raatin_stadion.png",
+      "suhteellinen_polku": "laajennus_v4/oulu_mega/oulu_raatin_stadion.png",
+      "koko": {
+        "leveys": 230,
+        "korkeus": 230
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 51.6
+      },
+      "tyyppi": "rakennus",
+      "kayttotarkoitus": "Isometrinen 3/4-rakennus tai tapahtumapaikka",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": {
+        "x": 100,
+        "y": 203,
+        "arvio": true
+      },
+      "hahmo_ruutujako": null,
+      "sha256_16": "f890a9f4df613224",
+      "lahtokansio": "laajennus_v4"
+    },
+    {
+      "tiedostonimi": "oulu_rotuaarin_pallo_korjattu.png",
+      "suhteellinen_polku": "laajennus_v4/oulu_mega/oulu_rotuaarin_pallo_korjattu.png",
+      "koko": {
+        "leveys": 200,
+        "korkeus": 200
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 48.4
+      },
+      "tyyppi": "maamerkki_prop",
+      "kayttotarkoitus": "Kaupunki- tai puistomaamerkki / katukaluste",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": null,
+      "hahmo_ruutujako": null,
+      "sha256_16": "619115cd30d2c260",
+      "lahtokansio": "laajennus_v4"
+    },
+    {
+      "tiedostonimi": "oulu_tahtitornin_kahvila.png",
+      "suhteellinen_polku": "laajennus_v4/oulu_mega/oulu_tahtitornin_kahvila.png",
+      "koko": {
+        "leveys": 240,
+        "korkeus": 240
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 46.8
+      },
+      "tyyppi": "rakennus",
+      "kayttotarkoitus": "Isometrinen 3/4-rakennus tai tapahtumapaikka",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": {
+        "x": 98,
+        "y": 234,
+        "arvio": true
+      },
+      "hahmo_ruutujako": null,
+      "sha256_16": "0e6fb7b3ea9d7c13",
+      "lahtokansio": "laajennus_v4"
+    },
+    {
+      "tiedostonimi": "oulu_toivoniemi_talo_keltainen.png",
+      "suhteellinen_polku": "laajennus_v4/oulu_mega/oulu_toivoniemi_talo_keltainen.png",
+      "koko": {
+        "leveys": 200,
+        "korkeus": 201
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 38.7
+      },
+      "tyyppi": "rakennus",
+      "kayttotarkoitus": "Isometrinen 3/4-rakennus tai tapahtumapaikka",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": {
+        "x": 96,
+        "y": 196,
+        "arvio": true
+      },
+      "hahmo_ruutujako": null,
+      "sha256_16": "4148b1ae979349cc",
+      "lahtokansio": "laajennus_v4"
+    },
+    {
+      "tiedostonimi": "oulu_toivoniemi_talo_roosa.png",
+      "suhteellinen_polku": "laajennus_v4/oulu_mega/oulu_toivoniemi_talo_roosa.png",
+      "koko": {
+        "leveys": 200,
+        "korkeus": 208
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 43.5
+      },
+      "tyyppi": "rakennus",
+      "kayttotarkoitus": "Isometrinen 3/4-rakennus tai tapahtumapaikka",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": {
+        "x": 108,
+        "y": 203,
+        "arvio": true
+      },
+      "hahmo_ruutujako": null,
+      "sha256_16": "2e4ca1451abdf016",
+      "lahtokansio": "laajennus_v4"
+    },
+    {
+      "tiedostonimi": "oulu_toivoniemi_talo_siniharmaa.png",
+      "suhteellinen_polku": "laajennus_v4/oulu_mega/oulu_toivoniemi_talo_siniharmaa.png",
+      "koko": {
+        "leveys": 200,
+        "korkeus": 209
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 41.2
+      },
+      "tyyppi": "rakennus",
+      "kayttotarkoitus": "Isometrinen 3/4-rakennus tai tapahtumapaikka",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": {
+        "x": 94,
+        "y": 204,
+        "arvio": true
+      },
+      "hahmo_ruutujako": null,
+      "sha256_16": "c0ab33a47af57257",
+      "lahtokansio": "laajennus_v4"
+    },
+    {
+      "tiedostonimi": "oulu_tuiran_biitsi_ranta.png",
+      "suhteellinen_polku": "laajennus_v4/oulu_mega/oulu_tuiran_biitsi_ranta.png",
+      "koko": {
+        "leveys": 200,
+        "korkeus": 200
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 48.6
+      },
+      "tyyppi": "rakennus",
+      "kayttotarkoitus": "Isometrinen 3/4-rakennus tai tapahtumapaikka",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": {
+        "x": 95,
+        "y": 179,
+        "arvio": true
+      },
+      "hahmo_ruutujako": null,
+      "sha256_16": "d2978abd000e20c0",
+      "lahtokansio": "laajennus_v4"
+    },
+    {
+      "tiedostonimi": "oulu_tuiran_biitsi_sauna.png",
+      "suhteellinen_polku": "laajennus_v4/oulu_mega/oulu_tuiran_biitsi_sauna.png",
+      "koko": {
+        "leveys": 193,
+        "korkeus": 190
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 52.1
+      },
+      "tyyppi": "rakennus",
+      "kayttotarkoitus": "Isometrinen 3/4-rakennus tai tapahtumapaikka",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": {
+        "x": 132,
+        "y": 169,
+        "arvio": true
+      },
+      "hahmo_ruutujako": null,
+      "sha256_16": "112968e4ec1aa70f",
+      "lahtokansio": "laajennus_v4"
+    },
+    {
+      "tiedostonimi": "oulu_valkoinen_silta_kulma.png",
+      "suhteellinen_polku": "laajennus_v4/oulu_mega/oulu_valkoinen_silta_kulma.png",
+      "koko": {
+        "leveys": 148,
+        "korkeus": 150
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 56.3
+      },
+      "tyyppi": "maamerkki_prop",
+      "kayttotarkoitus": "Kaupunki- tai puistomaamerkki / katukaluste",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": null,
+      "hahmo_ruutujako": null,
+      "sha256_16": "dc951d5ae9d8cdfc",
+      "lahtokansio": "laajennus_v4"
+    },
+    {
+      "tiedostonimi": "oulu_valkoinen_silta_suora.png",
+      "suhteellinen_polku": "laajennus_v4/oulu_mega/oulu_valkoinen_silta_suora.png",
+      "koko": {
+        "leveys": 151,
+        "korkeus": 150
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 39.5
+      },
+      "tyyppi": "maamerkki_prop",
+      "kayttotarkoitus": "Kaupunki- tai puistomaamerkki / katukaluste",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": null,
+      "hahmo_ruutujako": null,
+      "sha256_16": "472263acef2d0a3b",
+      "lahtokansio": "laajennus_v4"
+    },
+    {
+      "tiedostonimi": "porvoo_punaiset_ranta_aitat.png",
+      "suhteellinen_polku": "laajennus_v4/stadi_paikat/porvoo_punaiset_ranta_aitat.png",
+      "koko": {
+        "leveys": 217,
+        "korkeus": 210
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 48.4
+      },
+      "tyyppi": "rakennus",
+      "kayttotarkoitus": "Isometrinen 3/4-rakennus tai tapahtumapaikka",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": {
+        "x": 125,
+        "y": 185,
+        "arvio": true
+      },
+      "hahmo_ruutujako": null,
+      "sha256_16": "a78fc36784e3d9d3",
+      "lahtokansio": "laajennus_v4"
+    },
+    {
+      "tiedostonimi": "porvoo_punaiset_ranta_aitat_nb.png",
+      "suhteellinen_polku": "laajennus_v4/stadi_paikat/porvoo_punaiset_ranta_aitat_nb.png",
+      "koko": {
+        "leveys": 276,
+        "korkeus": 210
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 40.0
+      },
+      "tyyppi": "rakennus",
+      "kayttotarkoitus": "Isometrinen 3/4-rakennus tai tapahtumapaikka",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": {
+        "x": 144,
+        "y": 205,
+        "arvio": true
+      },
+      "hahmo_ruutujako": null,
+      "sha256_16": "7cf88e292a7d1bec",
+      "lahtokansio": "laajennus_v4"
+    },
+    {
+      "tiedostonimi": "porvoo_tuomiokirkko.png",
+      "suhteellinen_polku": "laajennus_v4/stadi_paikat/porvoo_tuomiokirkko.png",
+      "koko": {
+        "leveys": 260,
+        "korkeus": 251
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 48.4
+      },
+      "tyyppi": "rakennus",
+      "kayttotarkoitus": "Isometrinen 3/4-rakennus tai tapahtumapaikka",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": {
+        "x": 130,
+        "y": 239,
+        "arvio": true
+      },
+      "hahmo_ruutujako": null,
+      "sha256_16": "9455656d81e7aa56",
+      "lahtokansio": "laajennus_v4"
+    },
+    {
+      "tiedostonimi": "stadi_baana_pyorakuilu.png",
+      "suhteellinen_polku": "laajennus_v4/stadi_paikat/stadi_baana_pyorakuilu.png",
+      "koko": {
+        "leveys": 192,
+        "korkeus": 190
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 40.1
+      },
+      "tyyppi": "ajoneuvo_prop",
+      "kayttotarkoitus": "Kulkuväline / kiertuekalusto",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": null,
+      "hahmo_ruutujako": null,
+      "sha256_16": "c66b57b59570ca1a",
+      "lahtokansio": "laajennus_v4"
+    },
+    {
+      "tiedostonimi": "stadi_hakaniemen_halli.png",
+      "suhteellinen_polku": "laajennus_v4/stadi_paikat/stadi_hakaniemen_halli.png",
+      "koko": {
+        "leveys": 246,
+        "korkeus": 230
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 39.4
+      },
+      "tyyppi": "rakennus",
+      "kayttotarkoitus": "Isometrinen 3/4-rakennus tai tapahtumapaikka",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": {
+        "x": 93,
+        "y": 224,
+        "arvio": true
+      },
+      "hahmo_ruutujako": null,
+      "sha256_16": "930c045914c1918e",
+      "lahtokansio": "laajennus_v4"
+    },
+    {
+      "tiedostonimi": "stadi_kauppahalli.png",
+      "suhteellinen_polku": "laajennus_v4/stadi_paikat/stadi_kauppahalli.png",
+      "koko": {
+        "leveys": 191,
+        "korkeus": 190
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 47.4
+      },
+      "tyyppi": "rakennus",
+      "kayttotarkoitus": "Isometrinen 3/4-rakennus tai tapahtumapaikka",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": {
+        "x": 50,
+        "y": 174,
+        "arvio": true
+      },
+      "hahmo_ruutujako": null,
+      "sha256_16": "77d00da20b276fc6",
+      "lahtokansio": "laajennus_v4"
+    },
+    {
+      "tiedostonimi": "stadi_linnanmaki_vuoristorata.png",
+      "suhteellinen_polku": "laajennus_v4/stadi_paikat/stadi_linnanmaki_vuoristorata.png",
+      "koko": {
+        "leveys": 260,
+        "korkeus": 260
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 49.6
+      },
+      "tyyppi": "rakennus",
+      "kayttotarkoitus": "Isometrinen 3/4-rakennus tai tapahtumapaikka",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": {
+        "x": 128,
+        "y": 251,
+        "arvio": true
+      },
+      "hahmo_ruutujako": null,
+      "sha256_16": "d7bbd00bc8919129",
+      "lahtokansio": "laajennus_v4"
+    },
+    {
+      "tiedostonimi": "stadi_metrojuna_oranssi.png",
+      "suhteellinen_polku": "laajennus_v4/stadi_paikat/stadi_metrojuna_oranssi.png",
+      "koko": {
+        "leveys": 156,
+        "korkeus": 150
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 54.8
+      },
+      "tyyppi": "ajoneuvo_prop",
+      "kayttotarkoitus": "Kulkuväline / kiertuekalusto",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": null,
+      "hahmo_ruutujako": null,
+      "sha256_16": "d7721085ff72963d",
+      "lahtokansio": "laajennus_v4"
+    },
+    {
+      "tiedostonimi": "stadi_olympiastadion_torni.png",
+      "suhteellinen_polku": "laajennus_v4/stadi_paikat/stadi_olympiastadion_torni.png",
+      "koko": {
+        "leveys": 180,
+        "korkeus": 188
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 75.0
+      },
+      "tyyppi": "rakennus",
+      "kayttotarkoitus": "Isometrinen 3/4-rakennus tai tapahtumapaikka",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": {
+        "x": 90,
+        "y": 182,
+        "arvio": true
+      },
+      "hahmo_ruutujako": null,
+      "sha256_16": "9f766d7c46125ba7",
+      "lahtokansio": "laajennus_v4"
+    },
+    {
+      "tiedostonimi": "stadi_ratikka_vihrea.png",
+      "suhteellinen_polku": "laajennus_v4/stadi_paikat/stadi_ratikka_vihrea.png",
+      "koko": {
+        "leveys": 151,
+        "korkeus": 150
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 62.2
+      },
+      "tyyppi": "ajoneuvo_prop",
+      "kayttotarkoitus": "Kulkuväline / kiertuekalusto",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": null,
+      "hahmo_ruutujako": null,
+      "sha256_16": "c23d09dcb699b15a",
+      "lahtokansio": "laajennus_v4"
+    },
+    {
+      "tiedostonimi": "stadi_sompasauna.png",
+      "suhteellinen_polku": "laajennus_v4/stadi_paikat/stadi_sompasauna.png",
+      "koko": {
+        "leveys": 190,
+        "korkeus": 190
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 37.5
+      },
+      "tyyppi": "rakennus",
+      "kayttotarkoitus": "Isometrinen 3/4-rakennus tai tapahtumapaikka",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": {
+        "x": 90,
+        "y": 183,
+        "arvio": true
+      },
+      "hahmo_ruutujako": null,
+      "sha256_16": "df30668e1a754705",
+      "lahtokansio": "laajennus_v4"
+    },
+    {
+      "tiedostonimi": "stadi_suomenlinna_portti.png",
+      "suhteellinen_polku": "laajennus_v4/stadi_paikat/stadi_suomenlinna_portti.png",
+      "koko": {
+        "leveys": 220,
+        "korkeus": 220
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 43.2
+      },
+      "tyyppi": "rakennus",
+      "kayttotarkoitus": "Isometrinen 3/4-rakennus tai tapahtumapaikka",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": {
+        "x": 63,
+        "y": 189,
+        "arvio": true
+      },
+      "hahmo_ruutujako": null,
+      "sha256_16": "d14288c32e6de694",
+      "lahtokansio": "laajennus_v4"
+    },
+    {
+      "tiedostonimi": "stadi_suvilahti_kaasukello.png",
+      "suhteellinen_polku": "laajennus_v4/stadi_paikat/stadi_suvilahti_kaasukello.png",
+      "koko": {
+        "leveys": 250,
+        "korkeus": 249
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 40.7
+      },
+      "tyyppi": "rakennus",
+      "kayttotarkoitus": "Isometrinen 3/4-rakennus tai tapahtumapaikka",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": {
+        "x": 144,
+        "y": 234,
+        "arvio": true
+      },
+      "hahmo_ruutujako": null,
+      "sha256_16": "facbe948a6d1f88a",
+      "lahtokansio": "laajennus_v4"
+    },
+    {
+      "tiedostonimi": "stadi_torni_hotelli.png",
+      "suhteellinen_polku": "laajennus_v4/stadi_paikat/stadi_torni_hotelli.png",
+      "koko": {
+        "leveys": 200,
+        "korkeus": 201
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 65.9
+      },
+      "tyyppi": "rakennus",
+      "kayttotarkoitus": "Isometrinen 3/4-rakennus tai tapahtumapaikka",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": {
+        "x": 93,
+        "y": 195,
+        "arvio": true
+      },
+      "hahmo_ruutujako": null,
+      "sha256_16": "36c96b82bf9234bb",
+      "lahtokansio": "laajennus_v4"
+    },
+    {
+      "tiedostonimi": "stadi_tuomiokirkko.png",
+      "suhteellinen_polku": "laajennus_v4/stadi_paikat/stadi_tuomiokirkko.png",
+      "koko": {
+        "leveys": 300,
+        "korkeus": 302
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 49.5
+      },
+      "tyyppi": "rakennus",
+      "kayttotarkoitus": "Isometrinen 3/4-rakennus tai tapahtumapaikka",
+      "aiempi_versio_projektissa": [
+        "stadi/oulu_tuomiokirkko.png"
+      ],
+      "pelitila": "pelissa_aiempi_versio_tama_ehdokas",
+      "oven_kynnys_arvio": {
+        "x": 147,
+        "y": 297,
+        "arvio": true
+      },
+      "hahmo_ruutujako": null,
+      "sha256_16": "94003b6c554ed30f",
+      "lahtokansio": "laajennus_v4"
+    },
+    {
+      "tiedostonimi": "stadi_uspenski.png",
+      "suhteellinen_polku": "laajennus_v4/stadi_paikat/stadi_uspenski.png",
+      "koko": {
+        "leveys": 280,
+        "korkeus": 280
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 49.3
+      },
+      "tyyppi": "rakennus",
+      "kayttotarkoitus": "Isometrinen 3/4-rakennus tai tapahtumapaikka",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": {
+        "x": 138,
+        "y": 273,
+        "arvio": true
+      },
+      "hahmo_ruutujako": null,
+      "sha256_16": "d2b858027ac5d1a8",
+      "lahtokansio": "laajennus_v4"
+    },
+    {
+      "tiedostonimi": "tre_finlayson_tehdas.png",
+      "suhteellinen_polku": "laajennus_v4/suomi_kaupungit/tre_finlayson_tehdas.png",
+      "koko": {
+        "leveys": 251,
+        "korkeus": 250
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 43.8
+      },
+      "tyyppi": "rakennus",
+      "kayttotarkoitus": "Isometrinen 3/4-rakennus tai tapahtumapaikka",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": {
+        "x": 83,
+        "y": 241,
+        "arvio": true
+      },
+      "hahmo_ruutujako": null,
+      "sha256_16": "3492c51bca357454",
+      "lahtokansio": "laajennus_v4"
+    },
+    {
+      "tiedostonimi": "tre_nasinneula.png",
+      "suhteellinen_polku": "laajennus_v4/suomi_kaupungit/tre_nasinneula.png",
+      "koko": {
+        "leveys": 138,
+        "korkeus": 350
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 70.7
+      },
+      "tyyppi": "rakennus",
+      "kayttotarkoitus": "Isometrinen 3/4-rakennus tai tapahtumapaikka",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": {
+        "x": 68,
+        "y": 345,
+        "arvio": true
+      },
+      "hahmo_ruutujako": null,
+      "sha256_16": "4608fed1098dbd97",
+      "lahtokansio": "laajennus_v4"
+    },
+    {
+      "tiedostonimi": "tre_pispala_portaat.png",
+      "suhteellinen_polku": "laajennus_v4/suomi_kaupungit/tre_pispala_portaat.png",
+      "koko": {
+        "leveys": 260,
+        "korkeus": 205
+      },
+      "tila": "RGBA",
+      "lapinakyvyys": {
+        "on_alpha": true,
+        "lapinakyva_tausta": true,
+        "lapinakyva_osuus_pros": 37.2
+      },
+      "tyyppi": "rakennus",
+      "kayttotarkoitus": "Isometrinen 3/4-rakennus tai tapahtumapaikka",
+      "aiempi_versio_projektissa": [],
+      "pelitila": "ehdokas_scratch",
+      "oven_kynnys_arvio": {
+        "x": 128,
+        "y": 200,
+        "arvio": true
+      },
+      "hahmo_ruutujako": null,
+      "sha256_16": "a747f942342fc1b2",
+      "lahtokansio": "laajennus_v4"
+    }
+  ]
+}
