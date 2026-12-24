@@ -1,5 +1,6 @@
 // Kylän 3D-näkymä ja muiden 3D-näkymien käynnistys. peli.js lataa tämän. Pelin oma silmukka ja näppäimet säilyvät.
 import {pinArt} from './pins.js';
+import {installZoom,zoomBar,zoomNow,zoomWheel} from './zoomaus.js';
 import * as T from './lib/three.module.js';
 import {attachWorld,nearby,approach} from './bridge.js';
 import {bridgeView,frameMeter} from './bridge-view.js';
@@ -83,7 +84,7 @@ function button(parent,label,fn){
  parent.append(b);
  return b;
 }
-let renderer,view,link,world,zoom=1,dirty=true,last=0,lost=0;
+let renderer,view,link,world,dirty=true,last=0,lost=0;
 // Kylän mallit. Talot, eläimet, marjat ja pihat tehdään koodista, loput tiedostoista (k73-list.js, models.js).
 const buildings=modelCache(),plots=installPlots(),coarse=matchMedia('(pointer:coarse)').matches,shadows=()=>renderer.shadowMap.enabled;
 const made={home:()=>buildings('home'),siwa,spuge:mall,mohi:cabin,lampi:pond,sauna:barrel,party:moose,joro:homestead,kirkko:church};
@@ -245,8 +246,7 @@ function init(){
   if(ray.ray.intersectPlane(ground,point))link.walkTo(point.x,point.z);
  });
  cv.addEventListener('wheel',e=>{
-  if(api.isInputBlocked())return;
-  e.preventDefault();zoom=T.MathUtils.clamp(zoom*Math.exp(-.001*e.deltaY),.72,1.8);
+  if(!api.isInputBlocked())zoomWheel(e);
  },{passive:false});
  // Näytönohjain voi viedä kuvan hetkeksi (puhelimen tausta, ajurin nollaus). Näkymät kootaan uudelleen, enintään kolmesti.
  cv.addEventListener('webglcontextlost',()=>{
@@ -298,11 +298,12 @@ function draw(state){
  }
  if(phone){
   reserve(width-29,155,56,155);
+  reserve(62,height-128,108,50);
   reserve(width/2,height,width,Math.min(135,height*.22));
   reserve(Math.min(235,width/2),width>height?100:170,Math.min(470,width),width>height?100:170);
  }else if(typeof huOn!=='undefined'&&huOn){for(const r of huRects())reserve(...r)}
  else reserve(174,64,348,64);
- if(!view.draw(state,now/1000,zoom))return false;
+ if(!view.draw(state,now/1000,zoomNow()))return false;
  if(tools.hidden!==frame.inputBlocked)tools.hidden=frame.inputBlocked;
  if(world!==state.world){
   world=state.world;
@@ -339,6 +340,11 @@ function connect(){
 function sync(){tools.hidden=api.getCurrentScene()!=='world'||api.isInputBlocked()}
 for(const event of ['sceneChanged','dialogOpened','dialogClosed'])api.subscribe(event,sync);
 connect();sync();
+// Zoomausnapit näkyvät, kun jokin 3D-kartta on esillä eikä valikko tai minipeli ole päällä.
+// Kaupungissa isInputBlocked on aina tosi (bridge3d.js), joten siellä katsotaan dialogi ja valikko.
+const mapOpen=()=>api.getCurrentScene()==='world'?!!displayed&&!api.isInputBlocked():KP_3D.vis===true&&!dlg&&!meView;
+installZoom(base.parentElement,()=>!mapOpen());
+on('frame',()=>zoomBar(document.body.classList.contains('mob')&&mapOpen()));
 // Muut näkymät käyttävät samaa piirtäjää. prepare antaa sen valmiina tai tyhjän, restore palauttaa kylän koon.
 const enabled=()=>!!link,restore=()=>{dirty=true};
 function prepare(resize){if(!renderer)init();if((dirty||resize)&&!layout())return null;return renderer}

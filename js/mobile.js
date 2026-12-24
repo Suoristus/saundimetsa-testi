@@ -55,14 +55,19 @@ let MB=false,MB_LAND=false;
  // Koko näyttö: toimii, kun selain sallii. Jos peli on toisen sivun sisällä tai iPhonessa, selain ei salli – silloin nappi kertoo, miten koko näyttöön pääsee.
  const standalone=(()=>{try{return matchMedia('(display-mode: fullscreen)').matches===true||matchMedia('(display-mode: standalone)').matches===true||navigator.standalone===true}catch(e){return false}})();
  const framed=(()=>{try{return window.top!==window}catch(e){return true}})();
- const fsInfo=()=>{let o=$('mb-fsinfo');if(!o){o=el('div','mb-fsinfo','<div class="mb-fsbox"><h3>⛶ '+LL('Koko näyttö','Fullscreen')+'</h3><p>'+(framed?LL('Peli on nyt toisen sivun sisällä, eikä puhelimen selain anna sen piilottaa selaimen palkkeja.','The game is embedded in another page, so your phone browser will not let it hide the browser bars.'):LL('Tämä selain ei anna pelin mennä koko näyttöön suoraan.','This browser will not let the game go fullscreen directly.'))+'</p>'+
-   LL('<p><b>Näin pääset koko näyttöön:</b></p><ol><li>Avaa peli suoraan sen omasta osoitteesta selaimessa.</li><li>Lisää se kotinäytölle:<br><b>Android / Chrome:</b> ⋮-valikko → <i>Lisää aloitusnäytölle</i> tai <i>Asenna sovellus</i><br><b>iPhone / Safari:</b> Jaa-nappi → <i>Lisää Koti-valikkoon</i></li><li>Käynnistä peli kotinäytön kuvakkeesta. Se aukeaa koko näyttöön ilman selaimen palkkeja.</li></ol>','<p><b>How to go fullscreen:</b></p><ol><li>Open the game directly from its own address in your browser.</li><li>Add it to your home screen:<br><b>Android / Chrome:</b> ⋮ menu → <i>Add to Home screen</i> or <i>Install app</i><br><b>iPhone / Safari:</b> Share button → <i>Add to Home Screen</i></li><li>Launch the game from the home screen icon. It opens fullscreen without browser bars.</li></ol>')+
-   '<p class="mb-dim">'+LL('Siihen asti: käännä puhelin vaakatasoon, niin peli täyttää ruudun niin hyvin kuin selain antaa.','Until then: turn your phone sideways and the game fills the screen as well as the browser allows.')+'</p><button class="main">'+LL('Selvä','Got it')+'</button></div>',body);
+ // Ohje näytetään vain omalle puhelimelle (iPhone tai Android), jotta se mahtuu matalalle vaakanäytölle.
+ const ios=(()=>{try{return/iPhone|iPad|iPod/.test(navigator.userAgent)}catch(e){return false}})();
+ const fsInfo=()=>{let o=$('mb-fsinfo');if(!o){o=el('div','mb-fsinfo','<div class="mb-fsbox"><h3>⛶ '+LL('Koko näyttö','Fullscreen')+'</h3><p>'+(framed?LL('Peli on nyt toisen sivun sisällä. Avaa se ensin suoraan omasta osoitteestaan.','The game is embedded in another page. First open it from its own address.'):LL('Tämä selain ei päästä peliä suoraan koko näyttöön. Kotinäytön kuvakkeesta se onnistuu:','This browser will not let the game go fullscreen directly. It works from a home screen icon:'))+'</p><ol>'+
+   (ios?LL('<li>Paina selaimen Jaa-nappia.</li><li>Valitse <i>Lisää Koti-valikkoon</i>.</li>','<li>Tap the browser\'s Share button.</li><li>Choose <i>Add to Home Screen</i>.</li>'):LL('<li>Avaa selaimen ⋮-valikko.</li><li>Valitse <i>Lisää aloitusnäytölle</i> tai <i>Asenna sovellus</i>.</li>','<li>Open the browser\'s ⋮ menu.</li><li>Choose <i>Add to Home screen</i> or <i>Install app</i>.</li>'))+
+   LL('<li>Käynnistä peli uudesta kuvakkeesta.</li></ol>','<li>Start the game from the new icon.</li></ol>')+
+   (ios?LL('<p class="mb-dim">Kotinäytön pelillä on oma tallennuksensa. Jos olet jo pelannut, vie tallennus ensin täällä ja tuo se siellä kohdassa Tallennukset.</p>','<p class="mb-dim">The home screen game has its own save. If you have already played, first export your save here, then import it there under Saves.</p>'):'')+
+   '<button class="main">'+LL('Selvä','Got it')+'</button></div>',body);
   o.querySelector('button').onclick=()=>{o.style.display='none'};o.addEventListener('click',e=>{if(e.target===o)o.style.display='none'})}o.style.display='flex'};
  try{if(!standalone){fsB=el('button','mb-fs','⛶',btns);fsB.className='me-ib';fsB.title=LL('Koko näyttö','Fullscreen');fsB.setAttribute('data-lbl',LL('Koko näyttö','Fullscreen'));
-  fsB.onclick=()=>{fsB.blur();if(document.fullscreenElement){document.exitFullscreen().catch(()=>{});return}
+  const full=()=>{if(document.fullscreenElement){document.exitFullscreen().catch(()=>{});return}
    if(!document.fullscreenEnabled||!document.documentElement.requestFullscreen){fsInfo();return}
-   document.documentElement.requestFullscreen({navigationUI:'hide'}).then(()=>{try{window.screen.orientation.lock('landscape').catch(()=>{})}catch(e){}}).catch(()=>fsInfo())}}}catch(e){}
+   document.documentElement.requestFullscreen({navigationUI:'hide'}).then(()=>{try{window.screen.orientation.lock('landscape').catch(()=>{})}catch(e){}}).catch(()=>fsInfo())};
+  fsB.onclick=()=>{fsB.blur();full()};/** @type {any} */(window).mbFull=full}}catch(e){} // mbFull: sama toiminto alkuvalikossa (meta.js, K93)
  logBox.addEventListener('click',e=>{if(e.target===logBox)body.classList.remove('mb-logopen')});
 
  // --- osumamagneetti (K91): napautus, joka menee hieman ohi napista, osuu lähimpään nappiin. Oikea nappi voittaa aina, joten naapurit eivät varasta osumia. ---
@@ -72,7 +77,8 @@ let MB=false,MB_LAND=false;
    const t=document.elementFromPoint(px,py);if(t!==b&&!b.contains(t))return;best=b;bd=d;bx=px;by=py});
   return best&&{b:best,x:bx,y:by}};
  let mag=null,magT=0;const magEv=(n,e)=>{try{mag.b.dispatchEvent(new PointerEvent(n,{bubbles:true,cancelable:true,composed:true,pointerId:e.pointerId,pointerType:e.pointerType,isPrimary:true,button:0,buttons:n==='pointerdown'?1:0,clientX:mag.x,clientY:mag.y}))}catch(x){}};
- try{addEventListener('pointerdown',e=>{if(!MB||!e.isTrusted||e.button>0||!e.isPrimary)return;mag=null;const t=/** @type {any} */(e.target);
+ try{addEventListener('pointerdown',e=>{if(mag&&e.isTrusted&&!e.isPrimary&&/** @type {any} */(e.target)?.closest?.('#trial-map,#trial-astra,#trial-stadi')){magEv('pointercancel',{pointerId:mag.id,pointerType:'touch'});mag=null} // toinen sormi kartalla = nipistys, ei napin painallus (K93)
+   if(!MB||!e.isTrusted||e.button>0||!e.isPrimary)return;mag=null;const t=/** @type {any} */(e.target);
    if(!t||!t.closest||t.closest('button,select,input,textarea,a,label,[onclick],[role=button],.me-stick,.stg,.st-sub,.st-fc canvas'))return;
    const m=near(e.clientX,e.clientY);if(!m)return;mag={...m,id:e.pointerId,x0:e.clientX,y0:e.clientY};e.stopPropagation();magEv('pointerdown',e)},true);
   addEventListener('pointerup',e=>{const m=mag;if(!m||!e.isTrusted||e.pointerId!==m.id)return;e.stopPropagation();magEv('pointerup',e);mag=null;if(Math.hypot(e.clientX-m.x0,e.clientY-m.y0)>14)return;magT=Date.now();m.b.click()},true);

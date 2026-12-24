@@ -6,6 +6,7 @@ import {isoCamera,shadowFit} from './iso.js';
 import {shared} from './astra-kit.js';
 import {buildings,props,festaribussi} from './astra-models.js';
 import {festivalGround,hides} from './astra-land.js';
+import {zoomNow,zoomWheel} from './zoomaus.js';
 
 // Esteet ruutuina mallin mukaan: [puolileveys, puolisyvyys] tai lista osista [x, z, puolileveys, puolisyvyys].
 const solid={astra_asuntoauto:[2.4,.9],astra_auto:[1.7,.7],astra_bajamaja:[1.8,.5],astra_vesipiste:[1.1,.5],astra_teltta_kupoli:[1.4,1.3],astra_aggregaatti:[1,.5],astra_graffitiseina:[2.2,.2],
@@ -98,7 +99,7 @@ export function installAstra({base,layer,dialog,models,button,prepare,restore,en
  #trial-astra-tools{position:absolute;top:8px;left:8px;display:flex;gap:5px}#trial-astra-tools[hidden]{display:none}#trial-astra-tools select{max-width:150px}
  body.mob #trial-astra-tools{top:calc(60px + env(safe-area-inset-top));left:6px}body.mob #trial-astra p{top:calc(108px + env(safe-area-inset-top))}body.mob #trial-astra button.act{bottom:auto;top:62%;min-height:44px}`);
  const api=window.SM3D,ray=new T.Raycaster(),floor=new T.Plane(new T.Vector3(0,1,0),0),point=new T.Vector3();
- let view,active,grid,cv,failed=false,bugs=0,dirty=true,zoom=1;const pins=new Map(),select=document.createElement('select');
+ let view,active,grid,cv,failed=false,bugs=0,dirty=true;const pins=new Map(),select=document.createElement('select');
  menu.append(select);select.setAttribute('aria-label',LL('Kävele festivaalilla','Walk around the festival'));
  const goal=document.createElement('p'),toast=document.createElement('p');toast.className='toast';panel.append(goal,toast);
  const act=button(panel,'',()=>SCREENS.kaupunki.interact());act.className='act';
@@ -113,10 +114,9 @@ export function installAstra({base,layer,dialog,models,button,prepare,restore,en
   const hit=ray.intersectObjects(view.items.filter(m=>m.root.visible&&active.buildings.some(b=>b.id===m.id)&&ray.ray.intersectsSphere(m.ball)).map(m=>m.root),true)[0];
   if(hit){let o=hit.object;while(o&&!view.items.some(m=>m.root===o))o=o.parent;return visit(view.items.find(m=>m.root===o).id)}
   if(ray.ray.intersectPlane(floor,point))walk(point.x*20,point.z*20)}
- function wheel(e){e.preventDefault();zoom=T.MathUtils.clamp(zoom*Math.exp(-.001*e.deltaY),.6,1.9)}
  function finish(){
   panel.hidden=true;KP_3D.vis=false;
-  if(cv){cv.removeEventListener('click',click);cv.removeEventListener('wheel',wheel);if(cv.parentNode===panel)layer.prepend(cv);cv=null;if(layer.hidden)base.removeAttribute('aria-hidden');restore()}
+  if(cv){cv.removeEventListener('click',click);cv.removeEventListener('wheel',zoomWheel);if(cv.parentNode===panel)layer.prepend(cv);cv=null;if(layer.hidden)base.removeAttribute('aria-hidden');restore()}
   view?.dispose();view=active=null;for(const b of pins.values())b.remove();pins.clear();select.replaceChildren();
  }
  function pin(key,text,cls,go,x,y,z,taken,w,h){
@@ -131,11 +131,11 @@ export function installAstra({base,layer,dialog,models,button,prepare,restore,en
   if(KP.G!==grid){adaptGrid(KP);grid=KP.G}
   if(!view){active=api.getCityData();view=festivalView(active,models,LL);dirty=true;select.append(new Option(LL('Kävele…','Walk to…'),''),...active.buildings.map(b=>new Option(b.name,b.id)))}
   const renderer=prepare(dirty);if(!renderer)return;
-  if(!cv){cv=renderer.domElement;panel.prepend(cv);cv.setAttribute('aria-label',LL('Astrafestivaali 3D','Astra festival 3D'));cv.addEventListener('click',click);cv.addEventListener('wheel',wheel,{passive:false})}
+  if(!cv){cv=renderer.domElement;panel.prepend(cv);cv.setAttribute('aria-label',LL('Astrafestivaali 3D','Astra festival 3D'));cv.addEventListener('click',click);cv.addEventListener('wheel',zoomWheel,{passive:false})}
   const w=base.clientWidth||base.getBoundingClientRect().width,h=base.getBoundingClientRect().height;
   if(dirty){const r=base.getBoundingClientRect(),s=base.parentElement.getBoundingClientRect();Object.assign(panel.style,{left:r.left-s.left+'px',top:r.top-s.top+'px',width:r.width+'px',height:r.height+'px'});view.resize(r.width,r.height,document.body.classList.contains('mob')||r.width<600);dirty=false}
   panel.hidden=false;KP_3D.vis=true;base.setAttribute('aria-hidden','true');
-  const frame=api.getCityFrame(),heads=view.draw(renderer,frame,{zoom,dark:T.MathUtils.clamp(woNight(),0,1),hour:woDay*24,fx:woFx(),dt:dlg?0:Math.min(.05,dt)}),taken=[[w/2-24,h*.54-62,w/2+24,h*.54+8]];
+  const frame=api.getCityFrame(),heads=view.draw(renderer,frame,{zoom:zoomNow(),dark:T.MathUtils.clamp(woNight(),0,1),hour:woDay*24,fx:woFx(),dt:dlg?0:Math.min(.05,dt)}),taken=[[w/2-24,h*.54-62,w/2+24,h*.54+8]];if(document.body.classList.contains('mob'))taken.push([6,h-180,118,h]);
   for(const b of pins.values())b.seen=false;
   for(const c of heads)pin('ch_'+c.id,c.name,'talk',()=>meet(c.id),c.x/20,c.h+.25,c.y/20,taken,w,h);
   const near=frame.interaction;for(const b of active.buildings)if(!(near?.type==='building'&&near.id===b.id)){const m=view.items.find(q=>q.id===b.id);if(m?.root.visible)pin(b.id,b.name,'',()=>visit(b.id),b.x/20,(m.root.userData.label??m.ball.center.y*2)*.9+.4,b.y/20,taken,w,h)}

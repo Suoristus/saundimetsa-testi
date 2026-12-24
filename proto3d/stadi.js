@@ -15,6 +15,7 @@ import {ouluTalot,ouluMerkit,ouluKalusteet,ouluSeutu} from './oulu.js';
 import {tampereTalot,tampereMerkit,tampereKalusteet,tampereSeutu,taRatikka} from './tampere.js';
 import {pienet,isot as yhteiset,puu,vaunu,bussi,metrojuna,lahijuna,auto,vene} from './stadi-kalusteet.js';
 import {placeLife,skate,board} from './stadi-vaki.js';
+import {zoomNow,zoomWheel} from './zoomaus.js';
 
 const S2=Math.SQRT1_2,regions=['stadi','porvoo','oulu','tampere'];
 // omat = mallit, jotka on tehty talon oikeaan kokoon (ei skaalata pohjan mukaan)
@@ -153,7 +154,7 @@ export function installStadi({base,layer,dialog,models,button,prepare,restore,en
  body.hud3 #trial-stadi p:not(.toast){top:66px;right:12px;max-width:min(38%,420px)}body.hud3 #trial-stadi-tools,body.hud3 #trial-astra-tools{top:auto;bottom:48px;left:12px;z-index:3}
  body.mob #trial-stadi-tools{top:calc(60px + env(safe-area-inset-top));left:6px}body.mob #trial-stadi p{top:calc(108px + env(safe-area-inset-top))}body.mob #trial-stadi p.toast{top:auto}body.mob #trial-stadi button.act{bottom:auto;top:62%;min-height:44px}`);
  const api=window.SM3D,ray=new T.Raycaster(),point=new T.Vector3();
- let ready=false,wait=null,view,active,region,cv,failed=false,bugs=0,dirty=true,zoom=1,season=1;const pins=new Map(),select=document.createElement('select');
+ let ready=false,wait=null,view,active,region,cv,failed=false,bugs=0,dirty=true,season=1;const pins=new Map(),select=document.createElement('select');
  menu.append(select);select.setAttribute('aria-label',LL('Kävele kaupungilla','Walk around the city'));
  const goal=document.createElement('p'),toast=document.createElement('p'),load=document.createElement('div');toast.className='toast';load.className='load';panel.append(goal,toast,load);
  const act=button(panel,'',()=>SCREENS.kaupunki.interact());act.className='act';
@@ -168,10 +169,9 @@ export function installStadi({base,layer,dialog,models,button,prepare,restore,en
   if(hit){let o=hit.object;while(o&&!view.items.some(m=>m.root===o))o=o.parent;return visit(view.items.find(m=>m.root===o).id)}
   // Napautus osuu maaston pintaan: edetään sädettä pitkin, kunnes ollaan maassa.
   const o=ray.ray.origin,q=ray.ray.direction;for(let t=(o.y-11)/-q.y,i=0;i<120;i++,t+=.15){point.copy(o).addScaledVector(q,t);if(point.y<=Math.max(-.7,view.height(point.x,point.z)))return walk(point.x*20,point.z*20)}}
- function wheel(e){e.preventDefault();zoom=T.MathUtils.clamp(zoom*Math.exp(-.001*e.deltaY),.6,1.9)}
  function finish(){
   panel.hidden=true;KP_3D.vis=false;
-  if(cv){cv.removeEventListener('click',click);cv.removeEventListener('wheel',wheel);if(cv.parentNode===panel)layer.prepend(cv);cv=null;if(layer.hidden)base.removeAttribute('aria-hidden');restore()}
+  if(cv){cv.removeEventListener('click',click);cv.removeEventListener('wheel',zoomWheel);if(cv.parentNode===panel)layer.prepend(cv);cv=null;if(layer.hidden)base.removeAttribute('aria-hidden');restore()}
   view?.dispose();view=active=null;ready=false;wait=null;load.classList.remove('off');for(const b of pins.values())b.remove();pins.clear();select.replaceChildren();
  }
  function pin(key,text,cls,go,x,y,z,taken,w,h,top){
@@ -193,11 +193,11 @@ export function installStadi({base,layer,dialog,models,button,prepare,restore,en
   const renderer=prepare(dirty);if(!renderer)return;
   // Varjostimet käännetään taustalla latausruudun alla, jotta peli ei pysähdy.
   if(!ready){if(!wait.go){wait.go=1;wait.sum=0;const mine=view,done=()=>{if(view===mine)ready=true};view.warm(renderer).then(done,done)}cover();if((wait.sum+=dt)<8&&!ready)return}
-  if(!cv){cv=renderer.domElement;panel.prepend(cv);cv.setAttribute('aria-label',LL('Kaupunki 3D','City 3D')+': '+active.name);cv.addEventListener('click',click);cv.addEventListener('wheel',wheel,{passive:false})}
+  if(!cv){cv=renderer.domElement;panel.prepend(cv);cv.setAttribute('aria-label',LL('Kaupunki 3D','City 3D')+': '+active.name);cv.addEventListener('click',click);cv.addEventListener('wheel',zoomWheel,{passive:false})}
   const w=base.clientWidth||base.getBoundingClientRect().width,h=base.getBoundingClientRect().height,mob=document.body.classList.contains('mob');
   if(dirty){const r=place();view.resize(r.width,r.height,mob||r.width<600);dirty=false}
   panel.hidden=false;KP_3D.vis=true;load.classList.add('off');base.setAttribute('aria-hidden','true');
-  const frame=api.getCityFrame(),heads=view.draw(renderer,frame,{zoom,dark:T.MathUtils.clamp(woNight(),0,1),hour:woDay*24,fx:woFx(),dt:dlg?0:Math.min(.05,dt)});
+  const frame=api.getCityFrame(),heads=view.draw(renderer,frame,{zoom:zoomNow(),dark:T.MathUtils.clamp(woNight(),0,1),hour:woDay*24,fx:woFx(),dt:dlg?0:Math.min(.05,dt)});
   const bar=typeof huOn!=='undefined'&&huOn,taken=[[w/2-24,h*.54-62,w/2+24,h*.54+8]];if(bar)for(const [x,y,a,b] of huRects())taken.push([x-a/2,y-b,x+a/2,y]);
   const near=frame.interaction,top=bar?100:mob?frame.goal&&!dlg?178:138:78;act.hidden=!near||!!dlg;if(near){const text='[E] '+near.text;if(act.textContent!==text)act.textContent=text;const a=20+text.length*4.6;taken.push(mob?[w/2-a,h*.62,w/2+a,h*.62+44]:[w/2-a,h*.95-40,w/2+a,h])}
   for(const b of pins.values())b.seen=false;
